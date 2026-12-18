@@ -1,29 +1,11 @@
 ---
 api_specs:
-- filename: datacircle-datacircle-api-openapi.yml
+- filename: datacircle-api-openapi.yml
   format: yaml
-  label: Datacircle Datacircle API
-  slug: datacircle-datacircle-api
+  label: Datacircle API
+  slug: datacircle-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/datacircle/openapi/datacircle-datacircle-api-openapi.yml
-- filename: datacircle-fetchin-api-openapi.yml
-  format: yaml
-  label: Datacircle Fetchin API
-  slug: datacircle-fetchin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datacircle/openapi/datacircle-fetchin-api-openapi.yml
-- filename: datacircle-harvestapi-api-openapi.yml
-  format: yaml
-  label: Datacircle Harvest API
-  slug: datacircle-harvestapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datacircle/openapi/datacircle-harvestapi-api-openapi.yml
-- filename: datacircle-up2data-api-openapi.yml
-  format: yaml
-  label: Datacircle Up2 Data API
-  slug: datacircle-up2data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datacircle/openapi/datacircle-up2data-api-openapi.yml
+  url: https://artifacts.apis.io/datacircle/openapi/datacircle-api-openapi.yml
 claim_count: 15
 description: ''
 doc:
