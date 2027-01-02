@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: cielo-openapi-generated.yml
+  format: yaml
+  label: Cielo API
+  slug: cielo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cielo/openapi/_ae-authored/cielo-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:

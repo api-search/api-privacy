@@ -1,11 +1,89 @@
 ---
 api_specs:
-- filename: inboxapp-openapi-generated.yml
+- filename: inboxapp-account-links-api-openapi.yml
   format: yaml
-  label: Inboxapp API
-  slug: inboxapp-api
+  label: Inboxapp Account Links API
+  slug: inboxapp-account-links-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/inboxapp/openapi/_ae-authored/inboxapp-openapi-generated.yml
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-account-links-api-openapi.yml
+- filename: inboxapp-colors-api-openapi.yml
+  format: yaml
+  label: Inboxapp Colors API
+  slug: inboxapp-colors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-colors-api-openapi.yml
+- filename: inboxapp-contacts-api-openapi.yml
+  format: yaml
+  label: Inboxapp Contacts API
+  slug: inboxapp-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-contacts-api-openapi.yml
+- filename: inboxapp-events-api-openapi.yml
+  format: yaml
+  label: Inboxapp Events API
+  slug: inboxapp-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-events-api-openapi.yml
+- filename: inboxapp-members-api-openapi.yml
+  format: yaml
+  label: Inboxapp Members API
+  slug: inboxapp-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-members-api-openapi.yml
+- filename: inboxapp-messages-api-openapi.yml
+  format: yaml
+  label: Inboxapp Messages API
+  slug: inboxapp-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-messages-api-openapi.yml
+- filename: inboxapp-people-api-openapi.yml
+  format: yaml
+  label: Inboxapp People API
+  slug: inboxapp-people-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-people-api-openapi.yml
+- filename: inboxapp-platforms-api-openapi.yml
+  format: yaml
+  label: Inboxapp Platforms API
+  slug: inboxapp-platforms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-platforms-api-openapi.yml
+- filename: inboxapp-relationships-api-openapi.yml
+  format: yaml
+  label: Inboxapp Relationships API
+  slug: inboxapp-relationships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-relationships-api-openapi.yml
+- filename: inboxapp-statuses-api-openapi.yml
+  format: yaml
+  label: Inboxapp Statuses API
+  slug: inboxapp-statuses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-statuses-api-openapi.yml
+- filename: inboxapp-tags-api-openapi.yml
+  format: yaml
+  label: Inboxapp Tags API
+  slug: inboxapp-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-tags-api-openapi.yml
+- filename: inboxapp-team-api-openapi.yml
+  format: yaml
+  label: Inboxapp Team API
+  slug: inboxapp-team-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-team-api-openapi.yml
+- filename: inboxapp-threads-api-openapi.yml
+  format: yaml
+  label: Inboxapp Threads API
+  slug: inboxapp-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-threads-api-openapi.yml
+- filename: inboxapp-views-api-openapi.yml
+  format: yaml
+  label: Inboxapp Views API
+  slug: inboxapp-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inboxapp/openapi/inboxapp-views-api-openapi.yml
 claim_count: 19
 description: ''
 doc:

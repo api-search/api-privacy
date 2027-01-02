@@ -101,5 +101,5 @@ tags:
 - Portfolio
 - Finance
 - Artificial Intelligence
-- Non-Custodial
+- Non-custodial
 ---

@@ -59,7 +59,7 @@ synthetic: false
 tags:
 - Company
 - Simulation
-- SimOps
+- Sim Ops
 - Simulation Operations
 - HPC
 - CAE

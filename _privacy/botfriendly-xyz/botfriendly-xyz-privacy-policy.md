@@ -132,7 +132,7 @@ stated_fields:
 summary_line: 11 quoted statements, read from BotFriendly's own page on 2026-11-09.
 synthetic: false
 tags:
-- BotFriendly
+- Bot Friendly
 - AI Agents
 - Machine-to-Machine
 - API Directory

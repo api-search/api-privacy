@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: tracepass-eu-openapi.yml
+  format: yaml
+  label: TracePass API
+  slug: tracepass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tracepass-eu/openapi/tracepass-eu-openapi.yml
 claim_count: 30
 description: ''
 doc:
@@ -89,7 +96,7 @@ method: harvested
 model: claude-haiku-5-5
 name: tracepass-eu
 provenance_date: '2026-11-10'
-provider_name: tracepass-eu
+provider_name: TracePass
 provider_slug: tracepass-eu
 slug: tracepass-eu-privacy-policy
 source_date: '2026-11-10'

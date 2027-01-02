@@ -67,7 +67,7 @@ stated_fields:
 summary_line: 9 quoted statements, read from Cloudwell's own page on 2026-11-09.
 synthetic: false
 tags:
-- AppSource
+- App Source
 - Calendar Overlay
 - Microsoft 365
 - Microsoft Partner

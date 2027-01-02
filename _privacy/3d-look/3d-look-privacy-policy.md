@@ -1,4 +1,17 @@
 ---
+api_specs:
+- filename: 3d-look-persons-api-openapi.yml
+  format: yaml
+  label: 3DLOOK Persons API
+  slug: 3d-look-persons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3d-look/openapi/3d-look-persons-api-openapi.yml
+- filename: 3d-look-rest-auth-api-openapi.yml
+  format: yaml
+  label: 3DLOOK Rest Auth API
+  slug: 3d-look-rest-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3d-look/openapi/3d-look-rest-auth-api-openapi.yml
 claim_count: 20
 description: ''
 doc:
@@ -66,7 +79,7 @@ method: harvested
 model: claude-haiku-5-5
 name: 3D Look
 provenance_date: '2026-11-09'
-provider_name: 3D Look
+provider_name: 3DLOOK
 provider_slug: 3d-look
 slug: 3d-look-privacy-policy
 source_date: '2026-11-09'

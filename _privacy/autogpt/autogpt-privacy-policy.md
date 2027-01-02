@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: autogpt-platform-v2-openapi.yml
+  format: yaml
+  label: AutoGPT Platform API v2
+  slug: autogpt-platform-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/autogpt/openapi/autogpt-platform-v2-openapi.yml
 - filename: autogpt-analytics-api-openapi.yml
   format: yaml
   label: AutoGPT Analytics API

@@ -14,7 +14,7 @@ api_specs:
   url: https://artifacts.apis.io/university-of-gottingen/openapi/university-of-gottingen-iiif-presentation-api-openapi.yml
 - filename: university-of-gottingen-oai-pmh-api-openapi.yml
   format: yaml
-  label: University of Göttingen OAI PMH API
+  label: University of Göttingen oai pmh API
   slug: university-of-gottingen-oai-pmh-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gottingen/openapi/university-of-gottingen-oai-pmh-api-openapi.yml

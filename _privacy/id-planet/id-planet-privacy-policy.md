@@ -65,7 +65,7 @@ tags:
 - Web3
 - Blockchain
 - Gaming
-- GameFi
+- Game FI
 - Cryptocurrency
 - NFT
 - Digital Wallet

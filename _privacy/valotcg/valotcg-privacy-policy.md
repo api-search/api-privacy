@@ -36,6 +36,18 @@ api_specs:
   slug: valotcg-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/valotcg/openapi/valotcg-usage-api-openapi.yml
+- filename: valotcg-answers-api-openapi.yml
+  format: yaml
+  label: Valo.Data Answers API
+  slug: valotcg-answers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/valotcg/openapi/valotcg-answers-api-openapi.yml
+- filename: valotcg-scans-api-openapi.yml
+  format: yaml
+  label: Valo.Data Scans API
+  slug: valotcg-scans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/valotcg/openapi/valotcg-scans-api-openapi.yml
 claim_count: 26
 description: ''
 doc:
@@ -146,4 +158,7 @@ tags:
 - Trading Card Games
 - Pricing Data
 - Vision
+- MCP
+- Card Recognition
+- Collectibles
 ---

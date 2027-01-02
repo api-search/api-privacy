@@ -260,7 +260,7 @@ tags:
 - OpenAPI
 - Postman
 - MCP
-- Llms.txt
+- llms.txt
 - Agent-Native
 - APIKeys
 - IP Geolocation

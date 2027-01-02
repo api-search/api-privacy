@@ -1,41 +1,41 @@
 ---
 api_specs:
-- filename: mailsenpai-account-api-openapi.yml
-  format: yaml
-  label: SMTP Senpai (MailSenpai) Account API
-  slug: mailsenpai-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
 - filename: mailsenpai-log-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Log API
+  label: SMTP Senpai Log API
   slug: mailsenpai-log-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-log-api-openapi.yml
 - filename: mailsenpai-sending-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Sending API
+  label: SMTP Senpai Sending API
   slug: mailsenpai-sending-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-sending-api-openapi.yml
 - filename: mailsenpai-suppression-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Suppression API
+  label: SMTP Senpai Suppression API
   slug: mailsenpai-suppression-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-suppression-api-openapi.yml
 - filename: mailsenpai-webhooks-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Webhooks API
+  label: SMTP Senpai Webhooks API
   slug: mailsenpai-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-webhooks-api-openapi.yml
 - filename: mailsenpai-website-forms-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Website forms API
+  label: SMTP Senpai Website forms API
   slug: mailsenpai-website-forms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-website-forms-api-openapi.yml
+- filename: mailsenpai-account-api-openapi.yml
+  format: yaml
+  label: MailSenpai Account API
+  slug: mailsenpai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
 claim_count: 34
 description: ''
 doc:
@@ -137,7 +137,7 @@ method: harvested
 model: claude-haiku-5-5
 name: SMTP Senpai (MailSenpai)
 provenance_date: '2026-11-10'
-provider_name: SMTP Senpai (MailSenpai)
+provider_name: MailSenpai
 provider_slug: mailsenpai
 slug: mailsenpai-privacy-policy
 source_date: '2026-11-10'
@@ -166,8 +166,8 @@ summary_line: 34 quoted statements, read from SMTP Senpai (MailSenpai)'s own pag
 synthetic: false
 tags:
 - Email Marketing
-- B2B outreach
 - SMTP relay
 - Artificial Intelligence
 - Newsletter platform
+- Transactional Email
 ---

@@ -64,8 +64,8 @@ summary_line: 8 quoted statements, read from Asia Air Survey Co., Ltd.'s own pag
 synthetic: false
 tags:
 - Company
-- AerialSurvey
+- Aerial Survey
 - Geospatial
-- DroneTechnology
+- Drone Technology
 - Data Analytics
 ---

@@ -97,7 +97,7 @@ method: harvested
 model: claude-haiku-5-5
 name: cloro
 provenance_date: '2026-11-09'
-provider_name: Cloro Incorporation Ltd.
+provider_name: cloro
 provider_slug: cloro-dev
 slug: cloro-dev-privacy-policy
 source_date: '2026-11-09'

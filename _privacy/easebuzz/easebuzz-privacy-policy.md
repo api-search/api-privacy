@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: easebuzz-openapi-generated.yml
+  format: yaml
+  label: Easebuzz API
+  slug: easebuzz-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/easebuzz/openapi/_ae-authored/easebuzz-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:

@@ -78,12 +78,6 @@ api_specs:
   slug: instasent-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-oauth-api-openapi.yml
-- filename: instasent-price-api-openapi.yml
-  format: yaml
-  label: Instasent Price API
-  slug: instasent-price-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/instasent/openapi/instasent-price-api-openapi.yml
 - filename: instasent-project-api-openapi.yml
   format: yaml
   label: Instasent Project API
@@ -92,7 +86,7 @@ api_specs:
   url: https://artifacts.apis.io/instasent/openapi/instasent-project-api-openapi.yml
 - filename: instasent-rcs-sender-api-openapi.yml
   format: yaml
-  label: Instasent Rcs Sender API
+  label: Instasent RCS Sender API
   slug: instasent-rcs-sender-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-rcs-sender-api-openapi.yml
@@ -114,15 +108,9 @@ api_specs:
   slug: instasent-segment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-segment-api-openapi.yml
-- filename: instasent-sms-api-openapi.yml
-  format: yaml
-  label: Instasent Sms API
-  slug: instasent-sms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/instasent/openapi/instasent-sms-api-openapi.yml
 - filename: instasent-sms-sender-api-openapi.yml
   format: yaml
-  label: Instasent Sms Sender API
+  label: Instasent SMS Sender API
   slug: instasent-sms-sender-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-sms-sender-api-openapi.yml
@@ -144,6 +132,36 @@ api_specs:
   slug: instasent-third-party-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-third-party-api-openapi.yml
+- filename: instasent-media-api-openapi.yml
+  format: yaml
+  label: Instasent Media API
+  slug: instasent-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-media-api-openapi.yml
+- filename: instasent-price-api-openapi.yml
+  format: yaml
+  label: Instasent Price API
+  slug: instasent-price-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-price-api-openapi.yml
+- filename: instasent-rcs-api-openapi.yml
+  format: yaml
+  label: Instasent Rcs API
+  slug: instasent-rcs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-rcs-api-openapi.yml
+- filename: instasent-sms-api-openapi.yml
+  format: yaml
+  label: Instasent SMS API
+  slug: instasent-sms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-sms-api-openapi.yml
+- filename: instasent-webhook-api-openapi.yml
+  format: yaml
+  label: Instasent Webhook API
+  slug: instasent-webhook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-webhook-api-openapi.yml
 claim_count: 24
 description: ''
 doc:
@@ -247,7 +265,9 @@ tags:
 - Messaging
 - SMS
 - RCS
-- WhatsApp
 - Artificial Intelligence
 - Marketing
+- MCP
+- AI Agents
+- Customer Data Platform
 ---

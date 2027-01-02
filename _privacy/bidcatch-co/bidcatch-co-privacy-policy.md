@@ -66,5 +66,5 @@ tags:
 - Government
 - Procurement
 - Bids
-- EmailDigest
+- Email Digest
 ---

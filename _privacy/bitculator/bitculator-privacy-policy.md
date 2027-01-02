@@ -208,7 +208,7 @@ summary_line: 31 quoted statements, read from Bitculator's own page on 2026-11-0
 synthetic: false
 tags:
 - Cryptocurrency
-- crypto-market-data
+- Crypto Market Data
 - Blockchain
 - Finance
 - Fintech

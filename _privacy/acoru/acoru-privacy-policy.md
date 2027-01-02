@@ -83,5 +83,5 @@ tags:
 - Fintech
 - Fraud Prevention
 - Artificial Intelligence
-- AccountMonitoring
+- Account Monitoring
 ---

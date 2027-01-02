@@ -80,6 +80,6 @@ tags:
 - Benefits
 - Data
 - Health Tech
-- BenefitsConsulting
+- Benefits Consulting
 - Software-as-a-Service
 ---

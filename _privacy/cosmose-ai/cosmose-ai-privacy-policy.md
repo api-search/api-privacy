@@ -170,10 +170,10 @@ summary_line: 19 quoted statements, read from Cosmose AI's own page on 2026-11-0
 synthetic: false
 tags:
 - Retail Intelligence
-- offline-analytics
+- Offline Analytics
 - Location Intelligence
 - AdTech
-- consumer-behavior
+- Consumer Behavior
 - Shopper Analytics
 - Mobile SDK
 - Advertising

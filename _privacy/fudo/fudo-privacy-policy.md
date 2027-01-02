@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: fudo-customers-api-openapi.yml
-  format: yaml
-  label: Fudo Customers API
-  slug: fudo-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fudo/openapi/fudo-customers-api-openapi.yml
 - filename: fudo-discounts-api-openapi.yml
   format: yaml
   label: Fudo Discounts API
@@ -114,6 +108,12 @@ api_specs:
   slug: fudo-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fudo/openapi/fudo-users-api-openapi.yml
+- filename: fudo-customers-api-openapi.yml
+  format: yaml
+  label: Fudo Customers API
+  slug: fudo-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fudo/openapi/fudo-customers-api-openapi.yml
 claim_count: 21
 description: ''
 doc:

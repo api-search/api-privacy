@@ -139,7 +139,7 @@ synthetic: false
 tags:
 - Company
 - Developer Tools
-- NewsAggregator
+- News Aggregator
 - Artificial Intelligence
 - Community
 ---

@@ -91,5 +91,5 @@ tags:
 - Logistics
 - E-Commerce
 - Supply Chain
-- AlibabaGroup
+- Alibaba Group
 ---

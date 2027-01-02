@@ -80,4 +80,8 @@ tags:
 - GitHub Integration
 - AI Automation
 - Enterprise
+- Agile
+- AI
+- On-Premise
+- Slack Integration
 ---

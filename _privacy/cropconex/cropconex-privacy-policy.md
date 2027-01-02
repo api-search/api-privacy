@@ -88,7 +88,7 @@ synthetic: false
 tags:
 - Agriculture
 - Supply Chain
-- CommodityManagement
+- Commodity Management
 - Software-as-a-Service
 - Platform
 ---

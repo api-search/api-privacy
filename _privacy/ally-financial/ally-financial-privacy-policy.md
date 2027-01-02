@@ -80,4 +80,12 @@ tags:
 - Super-Regional Bank
 - Fortune 500
 - Consumer Banking
+- Brokerage
+- Trading
+- Finance
+- Stocks
+- Options
+- Market Data
+- Self-Directed
+- Financial Services
 ---

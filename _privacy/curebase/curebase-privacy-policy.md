@@ -89,7 +89,7 @@ tags:
 - Company
 - Health
 - Clinical Trials
-- eClinical
+- E Clinical
 - Life Sciences
 - Healthcare
 - Decentralized Clinical Trials

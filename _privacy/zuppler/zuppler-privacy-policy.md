@@ -92,6 +92,6 @@ synthetic: false
 tags:
 - Company
 - Online Ordering
-- RestaurantTech
+- Restaurant Tech
 - Software-as-a-Service
 ---

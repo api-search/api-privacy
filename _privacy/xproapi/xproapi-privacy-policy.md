@@ -1,50 +1,38 @@
 ---
 api_specs:
-- filename: xproapi-default-api-openapi.yml
-  format: yaml
-  label: Xproapi Default API
-  slug: xproapi-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-default-api-openapi.yml
-- filename: xproapi-follow-followings-api-openapi.yml
-  format: yaml
-  label: Xproapi Follow, Followings API
-  slug: xproapi-follow-followings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-follow-followings-api-openapi.yml
 - filename: xproapi-tweet-activity-api-openapi.yml
   format: yaml
-  label: Xproapi Tweet Activity API
+  label: Xproapi.com Tweet Activity API
   slug: xproapi-tweet-activity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-tweet-activity-api-openapi.yml
 - filename: xproapi-tweets-api-openapi.yml
   format: yaml
-  label: Xproapi Tweets API
+  label: Xproapi.com Tweets API
   slug: xproapi-tweets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-tweets-api-openapi.yml
 - filename: xproapi-users-api-openapi.yml
   format: yaml
-  label: Xproapi Users API
+  label: Xproapi.com Users API
   slug: xproapi-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-users-api-openapi.yml
 - filename: xproapi-followers-api-openapi.yml
   format: yaml
-  label: Xproapi Followers API
+  label: Xproapi.com Followers API
   slug: xproapi-followers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-followers-api-openapi.yml
 - filename: xproapi-following-api-openapi.yml
   format: yaml
-  label: Xproapi Following API
+  label: Xproapi.com Following API
   slug: xproapi-following-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-following-api-openapi.yml
 - filename: xproapi-mentions-api-openapi.yml
   format: yaml
-  label: Xproapi Mentions API
+  label: Xproapi.com Mentions API
   slug: xproapi-mentions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-mentions-api-openapi.yml
@@ -113,7 +101,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Xproapi
 provenance_date: '2026-11-10'
-provider_name: Xproapi
+provider_name: Xproapi.com
 provider_slug: xproapi
 slug: xproapi-privacy-policy
 source_date: '2026-11-10'

@@ -91,7 +91,7 @@ tags:
 - Industrial IoT
 - Machine Monitoring
 - OEE
-- FactoryOps
+- Factory Ops
 - Predictive Maintenance
 - Energy
 - Sensors

@@ -83,8 +83,8 @@ summary_line: 16 quoted statements, read from EnCirca's own page on 2026-11-09.
 synthetic: false
 tags:
 - Domain Registrar
-- icann-accredited
-- verified-tlds
+- Icann Accredited
+- Verified Tlds
 - Web Hosting
 - SSL
 ---

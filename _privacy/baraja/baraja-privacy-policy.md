@@ -84,5 +84,5 @@ tags:
 - LiDAR
 - Autonomous Vehicles
 - Deep Tech
-- AustralianStartup
+- Australian Startup
 ---

@@ -66,5 +66,5 @@ tags:
 - Testing
 - User Experience
 - Software-as-a-Service
-- CanaryUsers
+- Canary Users
 ---

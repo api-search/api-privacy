@@ -230,25 +230,25 @@ api_specs:
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-workflow-api-openapi.yml
 - filename: cubesoftware-chat-messages-api-openapi.yml
   format: yaml
-  label: Cube Chat Messages API
+  label: Cube Planning, Inc. Chat Messages API
   slug: cubesoftware-chat-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-messages-api-openapi.yml
 - filename: cubesoftware-chat-sessions-api-openapi.yml
   format: yaml
-  label: Cube Chat Sessions API
+  label: Cube Planning, Inc. Chat Sessions API
   slug: cubesoftware-chat-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-sessions-api-openapi.yml
 - filename: cubesoftware-content-type-api-openapi.yml
   format: yaml
-  label: Cube Content Type API
+  label: Cube Planning, Inc. Content Type API
   slug: cubesoftware-content-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-content-type-api-openapi.yml
 - filename: cubesoftware-permission-sets-api-openapi.yml
   format: yaml
-  label: Cube Permission Sets API
+  label: Cube Planning, Inc. Permission Sets API
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
@@ -312,7 +312,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Cube
 provenance_date: '2026-11-09'
-provider_name: Cube
+provider_name: Cube Planning, Inc.
 provider_slug: cubesoftware
 slug: cubesoftware-privacy-policy
 source_date: '2026-11-09'

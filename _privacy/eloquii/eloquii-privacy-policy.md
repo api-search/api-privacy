@@ -108,7 +108,7 @@ tags:
 - E-Commerce
 - Fashion
 - Apparel
-- Plus Size
+- Plus-Size
 - Direct to Consumer
 - Consumer
 ---

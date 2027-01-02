@@ -91,7 +91,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- DataReview
+- Data Review
 - CI/CD
 - Data Quality
 ---

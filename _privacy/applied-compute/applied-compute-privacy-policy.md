@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: applied-compute-openapi-generated.yml
+  format: yaml
+  label: Applied Compute API
+  slug: applied-compute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/applied-compute/openapi/_ae-authored/applied-compute-openapi-generated.yml
 claim_count: 22
 description: ''
 doc:

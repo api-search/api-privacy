@@ -108,6 +108,12 @@ api_specs:
   slug: novu-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/novu/openapi/novu-webhooks-api-openapi.yml
+- filename: novu-agents-api-openapi.yml
+  format: yaml
+  label: Novu Agents API
+  slug: novu-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-agents-api-openapi.yml
 claim_count: 21
 description: ''
 doc:

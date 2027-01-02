@@ -258,6 +258,60 @@ api_specs:
   slug: oracle-health-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-system-api-openapi.yml
+- filename: oracle-health-allergies-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Allergies API
+  slug: oracle-health-allergies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-allergies-api-openapi.yml
+- filename: oracle-health-chief-complaints-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Chief Complaints API
+  slug: oracle-health-chief-complaints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-chief-complaints-api-openapi.yml
+- filename: oracle-health-code-system-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Code System API
+  slug: oracle-health-code-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-code-system-api-openapi.yml
+- filename: oracle-health-conditions-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Conditions API
+  slug: oracle-health-conditions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-conditions-api-openapi.yml
+- filename: oracle-health-locations-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Locations API
+  slug: oracle-health-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-locations-api-openapi.yml
+- filename: oracle-health-messages-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Messages API
+  slug: oracle-health-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-messages-api-openapi.yml
+- filename: oracle-health-nomenclatures-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Nomenclatures API
+  slug: oracle-health-nomenclatures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-nomenclatures-api-openapi.yml
+- filename: oracle-health-personnel-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Personnel API
+  slug: oracle-health-personnel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-personnel-api-openapi.yml
+- filename: oracle-health-recipients-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Recipients API
+  slug: oracle-health-recipients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-recipients-api-openapi.yml
 - filename: oracle-health-allergy-intolerance-api-openapi.yml
   format: yaml
   label: Oracle Health (Cerner) Allergy Intolerance API
@@ -346,8 +400,8 @@ summary_line: 1 quoted statement, read from Oracle Health (Cerner)'s own page on
 synthetic: false
 tags:
 - Bulk FHIR
-- CapabilityStatement
-- CareAware
+- Capability Statement
+- Care Aware
 - Cerner Millennium
 - Clinical Data
 - Code Console
@@ -360,7 +414,7 @@ tags:
 - Interoperability
 - Millennium Platform
 - Multi-Tenant
-- OAuth
+- Authentication
 - Oracle
 - Oracle Health
 - Patient Access
@@ -368,5 +422,4 @@ tags:
 - SMART Backend Services
 - SMART on FHIR
 - US Core
-- Authentication
 ---

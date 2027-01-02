@@ -45,7 +45,7 @@ summary_line: 2 quoted statements, read from Dirigio's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- RestaurantTech
+- Restaurant Tech
 - Mobile Ordering
 - Japan
 - Platform

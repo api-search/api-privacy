@@ -105,6 +105,6 @@ tags:
 - Mind Mapping
 - Productivity
 - Software-as-a-Service
-- no-subscription
+- No Subscription
 - Export
 ---

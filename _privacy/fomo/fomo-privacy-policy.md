@@ -56,7 +56,7 @@ method: harvested
 model: claude-haiku-5-5
 name: fomo
 provenance_date: '2026-11-09'
-provider_name: fomo
+provider_name: FOMO Labs Inc.
 provider_slug: fomo
 slug: fomo-privacy-policy
 source_date: '2026-11-09'

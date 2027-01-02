@@ -54,7 +54,7 @@ method: harvested
 model: claude-haiku-5-5
 name: CausaLens
 provenance_date: '2026-11-09'
-provider_name: CausaLens
+provider_name: causaLens
 provider_slug: causalens
 slug: causalens-privacy-policy
 source_date: '2026-11-09'
@@ -87,4 +87,6 @@ tags:
 - Agents
 - Open Source
 - Python
+- Self-Hosted
+- Digital Workers
 ---

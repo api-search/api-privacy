@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: all3d-openapi-generated.yml
+  format: yaml
+  label: All3D API
+  slug: all3d-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/all3d/openapi/_ae-authored/all3d-openapi-generated.yml
 claim_count: 18
 description: ''
 doc:

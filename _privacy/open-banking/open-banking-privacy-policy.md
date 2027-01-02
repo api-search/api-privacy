@@ -56,7 +56,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Tatic
 provenance_date: '2026-11-10'
-provider_name: Tatic
+provider_name: Open Banking .io
 provider_slug: open-banking
 slug: open-banking-privacy-policy
 source_date: '2026-11-10'

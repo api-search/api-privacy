@@ -1,11 +1,53 @@
 ---
 api_specs:
-- filename: adbtd-com-openapi-generated.yml
+- filename: adbtd-com-account-api-openapi.yml
   format: yaml
-  label: adbtd API
-  slug: adbtd-com-api
+  label: adbtd Account API
+  slug: adbtd-com-account-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/adbtd-com/openapi/_ae-authored/adbtd-com-openapi-generated.yml
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-account-api-openapi.yml
+- filename: adbtd-com-check-api-openapi.yml
+  format: yaml
+  label: adbtd Check API
+  slug: adbtd-com-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-check-api-openapi.yml
+- filename: adbtd-com-deliverability-api-openapi.yml
+  format: yaml
+  label: adbtd Deliverability API
+  slug: adbtd-com-deliverability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-deliverability-api-openapi.yml
+- filename: adbtd-com-domains-api-openapi.yml
+  format: yaml
+  label: adbtd Domains API
+  slug: adbtd-com-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-domains-api-openapi.yml
+- filename: adbtd-com-ips-api-openapi.yml
+  format: yaml
+  label: adbtd Ips API
+  slug: adbtd-com-ips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-ips-api-openapi.yml
+- filename: adbtd-com-mailboxes-api-openapi.yml
+  format: yaml
+  label: adbtd Mailboxes API
+  slug: adbtd-com-mailboxes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-mailboxes-api-openapi.yml
+- filename: adbtd-com-me-api-openapi.yml
+  format: yaml
+  label: adbtd Me API
+  slug: adbtd-com-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-me-api-openapi.yml
+- filename: adbtd-com-messages-api-openapi.yml
+  format: yaml
+  label: adbtd Messages API
+  slug: adbtd-com-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adbtd-com/openapi/adbtd-com-messages-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

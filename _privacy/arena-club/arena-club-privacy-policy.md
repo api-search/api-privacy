@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: arena-club-openapi-generated.yml
+  format: yaml
+  label: Arena Club API
+  slug: arena-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arena-club/openapi/_ae-authored/arena-club-openapi-generated.yml
 claim_count: 28
 description: ''
 doc:

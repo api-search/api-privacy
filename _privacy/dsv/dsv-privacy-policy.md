@@ -1,17 +1,5 @@
 ---
 api_specs:
-- filename: dsv-booking-api-openapi.yml
-  format: yaml
-  label: DSV Booking API
-  slug: dsv-booking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dsv/openapi/dsv-booking-api-openapi.yml
-- filename: dsv-bookings-api-openapi.yml
-  format: yaml
-  label: DSV Bookings API
-  slug: dsv-bookings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dsv/openapi/dsv-bookings-api-openapi.yml
 - filename: dsv-bookingwebservice-api-openapi.yml
   format: yaml
   label: DSV Booking Web Service API
@@ -108,12 +96,6 @@ api_specs:
   slug: dsv-shipment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dsv/openapi/dsv-shipment-api-openapi.yml
-- filename: dsv-shipment-details-api-openapi.yml
-  format: yaml
-  label: DSV Shipment details API
-  slug: dsv-shipment-details-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dsv/openapi/dsv-shipment-details-api-openapi.yml
 - filename: dsv-shipment-document-api-openapi.yml
   format: yaml
   label: DSV Shipment document API
@@ -138,12 +120,6 @@ api_specs:
   slug: dsv-shipments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dsv/openapi/dsv-shipments-api-openapi.yml
-- filename: dsv-status-api-openapi.yml
-  format: yaml
-  label: DSV Status API
-  slug: dsv-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dsv/openapi/dsv-status-api-openapi.yml
 - filename: dsv-token-api-openapi.yml
   format: yaml
   label: DSV Token API
@@ -186,12 +162,36 @@ api_specs:
   slug: dsv-edocs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dsv/openapi/dsv-edocs-api-openapi.yml
+- filename: dsv-booking-api-openapi.yml
+  format: yaml
+  label: DSV Booking API
+  slug: dsv-booking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dsv/openapi/dsv-booking-api-openapi.yml
+- filename: dsv-bookings-api-openapi.yml
+  format: yaml
+  label: DSV Bookings API
+  slug: dsv-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dsv/openapi/dsv-bookings-api-openapi.yml
 - filename: dsv-product-data-api-openapi.yml
   format: yaml
   label: DSV Product Data API
   slug: dsv-product-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dsv/openapi/dsv-product-data-api-openapi.yml
+- filename: dsv-shipment-details-api-openapi.yml
+  format: yaml
+  label: DSV Shipment details API
+  slug: dsv-shipment-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dsv/openapi/dsv-shipment-details-api-openapi.yml
+- filename: dsv-status-api-openapi.yml
+  format: yaml
+  label: DSV Status API
+  slug: dsv-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dsv/openapi/dsv-status-api-openapi.yml
 claim_count: 28
 description: ''
 doc:

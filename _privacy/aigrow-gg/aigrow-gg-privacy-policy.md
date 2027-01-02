@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: aigrow-gg-openapi-generated.yml
+- filename: aigrow-gg-openapi.yml
   format: yaml
-  label: AIGROW API
+  label: AIGROW AI API
   slug: aigrow-gg-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/aigrow-gg/openapi/_ae-authored/aigrow-gg-openapi-generated.yml
+  url: https://artifacts.apis.io/aigrow-gg/openapi/aigrow-gg-openapi.yml
 claim_count: 28
 description: ''
 doc:
@@ -118,9 +118,9 @@ summary_line: 28 quoted statements, read from AIGROW's own page on 2026-11-09.
 synthetic: false
 tags:
 - Artificial Intelligence
-- Marketing
-- SEO
-- Automation
-- Growth
+- LLM
+- API Gateway
+- Generative AI
+- Model Routing
 - Company
 ---

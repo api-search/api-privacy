@@ -110,5 +110,5 @@ tags:
 - Balneology
 - Booking
 - Room Rates
-- google-hotels
+- Google Hotels
 ---

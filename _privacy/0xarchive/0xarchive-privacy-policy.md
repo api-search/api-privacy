@@ -432,6 +432,60 @@ api_specs:
   slug: 0xarchive-webhooks-watched-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-webhooks-watched-addresses-api-openapi.yml
+- filename: 0xarchive-feedback-api-openapi.yml
+  format: yaml
+  label: 0xArchive Feedback API
+  slug: 0xarchive-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-feedback-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Positioning API
+  slug: 0xarchive-hip-3-builder-perps-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Trade Intent API
+  slug: 0xarchive-hip-3-builder-perps-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-factors-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Factors API
+  slug: 0xarchive-hyperliquid-factors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-factors-api-openapi.yml
+- filename: 0xarchive-hyperliquid-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Positioning API
+  slug: 0xarchive-hyperliquid-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-positioning-api-openapi.yml
+- filename: 0xarchive-hyperliquid-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Trade Intent API
+  slug: 0xarchive-hyperliquid-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - USDC Flows API
+  slug: 0xarchive-hyperliquid-usdc-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+- filename: 0xarchive-sec-filings-api-openapi.yml
+  format: yaml
+  label: 0xArchive SEC Filings API
+  slug: 0xarchive-sec-filings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sec-filings-api-openapi.yml
+- filename: 0xarchive-sports-odds-api-openapi.yml
+  format: yaml
+  label: 0xArchive Sports Odds API
+  slug: 0xarchive-sports-odds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sports-odds-api-openapi.yml
 claim_count: 22
 description: ''
 doc:
@@ -545,7 +599,7 @@ tags:
 - Prediction Markets
 - WebSocket
 - Streaming
-- historical-replay
+- Historical Replay
 - Parquet
 - Bulk Data
 - MCP

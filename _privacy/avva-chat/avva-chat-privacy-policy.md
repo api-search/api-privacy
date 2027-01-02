@@ -99,7 +99,7 @@ summary_line: 22 quoted statements, read from avva's own page on 2026-11-09.
 synthetic: false
 tags:
 - Artificial Intelligence
-- DecisionModel
+- Decision-Model
 - Expertise
 - Platform
 - Barcelona

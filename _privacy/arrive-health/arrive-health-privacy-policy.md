@@ -75,5 +75,5 @@ tags:
 - Healthcare
 - Patient Engagement
 - Health Tech
-- InterraHealth
+- Interra Health
 ---

@@ -72,7 +72,7 @@ synthetic: false
 tags:
 - Astrology
 - Chinese Philosophy
-- BaZi
+- BA ZI
 - Self-Reflection
 - Company
 ---

@@ -91,7 +91,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- KnowledgeDiscovery
+- Knowledge Discovery
 - Platform
-- SelfImproving
+- Self Improving
 ---

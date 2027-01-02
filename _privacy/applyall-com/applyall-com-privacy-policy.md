@@ -121,7 +121,7 @@ synthetic: false
 tags:
 - Job Search
 - Artificial Intelligence
-- InterviewGuarantee
+- Interview Guarantee
 - Career Coaching
 - White Label
 ---

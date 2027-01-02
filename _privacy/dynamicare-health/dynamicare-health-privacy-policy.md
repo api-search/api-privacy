@@ -90,7 +90,7 @@ synthetic: false
 tags:
 - Health
 - Digital Therapeutics
-- SubstanceUseRecovery
+- Substance Use Recovery
 - Health Tech
 - Mental Health
 ---

@@ -51,7 +51,7 @@ summary_line: 3 quoted statements, read from whensport-com's own page on 2026-11
 synthetic: false
 tags:
 - Sports
-- LiveSchedules
-- TimezoneConversion
+- Live Schedules
+- Timezone Conversion
 - Data
 ---

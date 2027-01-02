@@ -138,10 +138,10 @@ tags:
 - Energy
 - Smart Home
 - Smart Meter
-- ElectricityPricing
+- Electricity Pricing
 - EV Charging
-- HeatPump
-- SolarInverter
+- Heat Pump
+- Solar Inverter
 - Home Battery
 - GraphQL
 - OAuth

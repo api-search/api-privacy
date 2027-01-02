@@ -1,4 +1,23 @@
 ---
+api_specs:
+- filename: decagon-agent-versioning-api-openapi.yml
+  format: yaml
+  label: Decagon Agent Versioning API
+  slug: decagon-agent-versioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/decagon/openapi/decagon-agent-versioning-api-openapi.yml
+- filename: decagon-simulation-api-openapi.yml
+  format: yaml
+  label: Decagon Simulation API
+  slug: decagon-simulation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/decagon/openapi/decagon-simulation-api-openapi.yml
+- filename: decagon-simulations-api-openapi.yml
+  format: yaml
+  label: Decagon Simulations API
+  slug: decagon-simulations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/decagon/openapi/decagon-simulations-api-openapi.yml
 claim_count: 14
 description: ''
 doc:

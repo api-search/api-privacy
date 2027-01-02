@@ -117,7 +117,7 @@ summary_line: 27 quoted statements, read from HookDeploy's own page on 2026-11-0
 synthetic: false
 tags:
 - Webhook
-- PrivateInfrastructure
+- Private Infrastructure
 - Security
 - Integration
 - Developer Tools

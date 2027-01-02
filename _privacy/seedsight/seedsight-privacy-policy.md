@@ -71,7 +71,7 @@ tags:
 - Agriculture
 - Food
 - Artificial Intelligence
-- Optical Sensing
+- Optical-Sensing
 - Grain
 - Traceability
 - Food Safety

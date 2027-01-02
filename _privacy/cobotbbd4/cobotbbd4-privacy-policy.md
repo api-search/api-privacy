@@ -76,7 +76,7 @@ synthetic: false
 tags:
 - Company
 - Gaming
-- OnlineTournament
+- Online Tournament
 - Community
 - Sports
 ---

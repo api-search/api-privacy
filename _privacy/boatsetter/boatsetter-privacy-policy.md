@@ -100,7 +100,7 @@ tags:
 - Boating
 - Maritime
 - Yacht Charter
-- Watersports
+- Water Sports
 - Recreation
 - Sharing Economy
 ---

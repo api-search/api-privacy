@@ -118,7 +118,7 @@ summary_line: 20 quoted statements, read from Virtuosis Voice Biomarker API's ow
 synthetic: false
 tags:
 - Digital Health
-- VoiceBiomarkers
+- Voice Biomarkers
 - Speech Analysis
 - acoustic analysis
 - Medical Devices

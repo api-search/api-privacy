@@ -80,7 +80,7 @@ summary_line: 12 quoted statements, read from CallUpOnIt's own page on 2026-11-0
 synthetic: false
 tags:
 - Reminders
-- voice-calls
+- Voice Calls
 - Email Scheduling
 - AI Agents
 ---

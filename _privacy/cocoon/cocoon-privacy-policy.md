@@ -91,6 +91,6 @@ tags:
 - Payroll
 - HRIS
 - Employee Benefits
-- EmployeeLeave
+- Employee Leave
 - Software-as-a-Service
 ---

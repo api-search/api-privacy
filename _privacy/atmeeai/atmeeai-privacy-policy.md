@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: atmeeai-openapi-generated.yml
+  format: yaml
+  label: Atmee.ai API
+  slug: atmeeai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/atmeeai/openapi/_ae-authored/atmeeai-openapi-generated.yml
 claim_count: 25
 description: ''
 doc:

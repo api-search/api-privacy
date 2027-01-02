@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: hinge-openapi-generated.yml
+  format: yaml
+  label: Hinge API
+  slug: hinge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hinge/openapi/_ae-authored/hinge-openapi-generated.yml
 claim_count: 23
 description: ''
 doc:

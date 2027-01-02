@@ -70,7 +70,7 @@ method: harvested
 model: claude-haiku-5-5
 name: AuditBoard
 provenance_date: '2026-11-09'
-provider_name: AuditBoard
+provider_name: Optro
 provider_slug: auditboard
 slug: auditboard-privacy-policy
 source_date: '2026-11-09'

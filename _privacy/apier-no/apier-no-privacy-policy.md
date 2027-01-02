@@ -6,30 +6,6 @@ api_specs:
   slug: apier-no-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apier-no/openapi/apier-no-account-api-openapi.yml
-- filename: apier-no-actions-api-openapi.yml
-  format: yaml
-  label: Apier.no Actions API
-  slug: apier-no-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apier-no/openapi/apier-no-actions-api-openapi.yml
-- filename: apier-no-admin-api-openapi.yml
-  format: yaml
-  label: Apier.no Admin API
-  slug: apier-no-admin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apier-no/openapi/apier-no-admin-api-openapi.yml
-- filename: apier-no-altinn-api-openapi.yml
-  format: yaml
-  label: Apier.no Altinn API
-  slug: apier-no-altinn-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apier-no/openapi/apier-no-altinn-api-openapi.yml
-- filename: apier-no-auth-gateway-api-openapi.yml
-  format: yaml
-  label: Apier.no Auth Gateway API
-  slug: apier-no-auth-gateway-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apier-no/openapi/apier-no-auth-gateway-api-openapi.yml
 - filename: apier-no-brreg-api-openapi.yml
   format: yaml
   label: Apier.no Brreg API
@@ -54,12 +30,6 @@ api_specs:
   slug: apier-no-discovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apier-no/openapi/apier-no-discovery-api-openapi.yml
-- filename: apier-no-fullmakt-api-openapi.yml
-  format: yaml
-  label: Apier.no Fullmakt API
-  slug: apier-no-fullmakt-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apier-no/openapi/apier-no-fullmakt-api-openapi.yml
 - filename: apier-no-infrastructure-api-openapi.yml
   format: yaml
   label: Apier.no Infrastructure API
@@ -96,6 +66,36 @@ api_specs:
   slug: apier-no-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apier-no/openapi/apier-no-subscriptions-api-openapi.yml
+- filename: apier-no-auth-gateway-api-openapi.yml
+  format: yaml
+  label: Apier.no Auth Gateway API
+  slug: apier-no-auth-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apier-no/openapi/apier-no-auth-gateway-api-openapi.yml
+- filename: apier-no-actions-api-openapi.yml
+  format: yaml
+  label: Apier Actions API
+  slug: apier-no-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apier-no/openapi/apier-no-actions-api-openapi.yml
+- filename: apier-no-admin-api-openapi.yml
+  format: yaml
+  label: Apier Admin API
+  slug: apier-no-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apier-no/openapi/apier-no-admin-api-openapi.yml
+- filename: apier-no-altinn-api-openapi.yml
+  format: yaml
+  label: Apier Altinn API
+  slug: apier-no-altinn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apier-no/openapi/apier-no-altinn-api-openapi.yml
+- filename: apier-no-fullmakt-api-openapi.yml
+  format: yaml
+  label: Apier Fullmakt API
+  slug: apier-no-fullmakt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apier-no/openapi/apier-no-fullmakt-api-openapi.yml
 claim_count: 24
 description: ''
 doc:
@@ -172,7 +172,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Apier.no
 provenance_date: '2026-11-09'
-provider_name: Apier.no
+provider_name: Apier
 provider_slug: apier-no
 slug: apier-no-privacy-policy
 source_date: '2026-11-09'
@@ -204,4 +204,8 @@ tags:
 - Company Data
 - MCP
 - Verification
+- Norwegian company data
+- Signing authority
+- AI Agents
+- KYBA
 ---

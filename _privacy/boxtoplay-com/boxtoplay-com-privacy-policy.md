@@ -102,5 +102,5 @@ tags:
 - Gaming
 - Minecraft
 - VPS
-- TeamSpeak
+- Team Speak
 ---

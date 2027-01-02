@@ -298,5 +298,5 @@ tags:
 - Machine Learning
 - Mobile Marketing
 - Reporting
-- user-events
+- User Events
 ---

@@ -95,7 +95,7 @@ synthetic: false
 tags:
 - Company
 - Design Systems
-- DesignOps
+- Design Ops
 - Accessibility
 - Artificial Intelligence
 - MCP

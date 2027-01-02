@@ -93,7 +93,7 @@ summary_line: 19 quoted statements, read from Redcat's own page on 2026-11-10.
 synthetic: false
 tags:
 - Hospitality
-- RestaurantTech
+- Restaurant Tech
 - Ordering
 - Loyalty
 - Delivery

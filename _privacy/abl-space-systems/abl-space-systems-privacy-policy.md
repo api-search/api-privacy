@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: abl-space-systems-openapi-generated.yml
+  format: yaml
+  label: ABL Space Systems API
+  slug: abl-space-systems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/abl-space-systems/openapi/_ae-authored/abl-space-systems-openapi-generated.yml
 claim_count: 13
 description: ''
 doc:

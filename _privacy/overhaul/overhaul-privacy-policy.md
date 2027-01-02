@@ -88,7 +88,7 @@ tags:
 - Supply Chain Visibility
 - Logistics
 - Transportation
-- cargo-security
+- Cargo Security
 - Risk Management
 - Fraud Prevention
 - Cold Chain

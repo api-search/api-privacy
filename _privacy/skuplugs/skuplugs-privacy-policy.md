@@ -63,7 +63,7 @@ summary_line: 9 quoted statements, read from SKUPLUGS's own page on 2026-11-10.
 synthetic: false
 tags:
 - E-Commerce
-- InventorySync
+- Inventory Sync
 - No-Code
 - POS Integration
 - Multi-Channel

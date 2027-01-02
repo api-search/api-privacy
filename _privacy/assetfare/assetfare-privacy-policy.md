@@ -141,7 +141,7 @@ tags:
 - Asset Transfer
 - Bridge
 - Cross-Chain
-- Non-Custodial
+- Non-custodial
 - Cryptocurrency
 - Solana
 - Base

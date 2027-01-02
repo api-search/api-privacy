@@ -1,4 +1,17 @@
 ---
+api_specs:
+- filename: remitly-payouts-openapi-generated.yml
+  format: yaml
+  label: Remitly Payouts API Payee accounts A Remitly account for each payee. Payees register for API
+  slug: payouts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remitly/openapi/_ae-authored/remitly-payouts-openapi-generated.yml
+- filename: remitly-transfers-openapi-generated.yml
+  format: yaml
+  label: Remitly Transfers API Direct transfers Cross-border sending inside your product. You col API
+  slug: transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remitly/openapi/_ae-authored/remitly-transfers-openapi-generated.yml
 claim_count: 24
 description: ''
 doc:

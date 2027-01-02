@@ -92,7 +92,7 @@ stated_fields:
 summary_line: 24 quoted statements, read from nsave's own page on 2026-11-10.
 synthetic: false
 tags:
-- Multi‑Currency Accounts
+- Multi-Currency Accounts
 - Money Transfer
 - Currency Conversion
 - Payroll

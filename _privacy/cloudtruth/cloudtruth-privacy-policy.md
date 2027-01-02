@@ -205,7 +205,7 @@ summary_line: 13 quoted statements, read from CloudTruth's own page on 2026-11-0
 synthetic: false
 tags:
 - Company
-- ConfigManagement
+- Config Management
 - DevOps
 - Cloud
 - Security

@@ -107,7 +107,7 @@ summary_line: 25 quoted statements, read from AI Commander's own page on 2026-11
 synthetic: false
 tags:
 - Artificial Intelligence
-- RemoteShell
+- Remote Shell
 - Machine Learning
 - Automation
 - Cloud

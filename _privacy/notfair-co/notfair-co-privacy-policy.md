@@ -1,23 +1,23 @@
 ---
 api_specs:
-- filename: notfair-co-health-api-openapi.yml
-  format: yaml
-  label: notfair-co Health API
-  slug: notfair-co-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
-- filename: notfair-co-mcp-api-openapi.yml
-  format: yaml
-  label: notfair-co MCP API
-  slug: notfair-co-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 - filename: notfair-co-well-known-api-openapi.yml
   format: yaml
   label: notfair-co .well Known API
   slug: notfair-co-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-well-known-api-openapi.yml
+- filename: notfair-co-health-api-openapi.yml
+  format: yaml
+  label: NotFair Health API
+  slug: notfair-co-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
+- filename: notfair-co-mcp-api-openapi.yml
+  format: yaml
+  label: NotFair MCP API
+  slug: notfair-co-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 claim_count: 13
 description: ''
 doc:
@@ -73,7 +73,7 @@ method: harvested
 model: claude-haiku-5-5
 name: notfair-co
 provenance_date: '2026-11-10'
-provider_name: notfair-co
+provider_name: NotFair
 provider_slug: notfair-co
 slug: notfair-co-privacy-policy
 source_date: '2026-11-10'

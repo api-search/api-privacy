@@ -113,7 +113,7 @@ stated_fields:
 summary_line: 29 quoted statements, read from Quaisr's own page on 2026-11-10.
 synthetic: false
 tags:
-- SimOps
+- Sim Ops
 - Engineering
 - Simulation
 - Connectivity

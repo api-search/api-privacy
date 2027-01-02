@@ -1,4 +1,53 @@
 ---
+api_specs:
+- filename: quantral-agent-api-openapi.yml
+  format: yaml
+  label: Quantral Agent API
+  slug: quantral-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-agent-api-openapi.yml
+- filename: quantral-authors-api-openapi.yml
+  format: yaml
+  label: Quantral Authors API
+  slug: quantral-authors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-authors-api-openapi.yml
+- filename: quantral-companies-api-openapi.yml
+  format: yaml
+  label: Quantral Companies API
+  slug: quantral-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-companies-api-openapi.yml
+- filename: quantral-events-api-openapi.yml
+  format: yaml
+  label: Quantral Events API
+  slug: quantral-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-events-api-openapi.yml
+- filename: quantral-industries-api-openapi.yml
+  format: yaml
+  label: Quantral Industries API
+  slug: quantral-industries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-industries-api-openapi.yml
+- filename: quantral-me-api-openapi.yml
+  format: yaml
+  label: Quantral Me API
+  slug: quantral-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-me-api-openapi.yml
+- filename: quantral-signals-api-openapi.yml
+  format: yaml
+  label: Quantral Signals API
+  slug: quantral-signals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-signals-api-openapi.yml
+- filename: quantral-stories-api-openapi.yml
+  format: yaml
+  label: Quantral Stories API
+  slug: quantral-stories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/quantral/openapi/quantral-stories-api-openapi.yml
 claim_count: 24
 description: ''
 doc:

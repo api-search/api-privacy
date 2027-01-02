@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: general-intelligence-openapi-generated.yml
+  format: yaml
+  label: General Intelligence API
+  slug: general-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/general-intelligence/openapi/_ae-authored/general-intelligence-openapi-generated.yml
 claim_count: 29
 description: ''
 doc:
@@ -87,7 +94,7 @@ method: harvested
 model: claude-haiku-5-5
 name: General Intelligence
 provenance_date: '2026-11-09'
-provider_name: General Intelligence
+provider_name: The General Intelligence Company
 provider_slug: general-intelligence
 slug: general-intelligence-privacy-policy
 source_date: '2026-11-09'

@@ -102,7 +102,7 @@ synthetic: false
 tags:
 - Low-Code
 - Workflow Automation
-- enterprise-apps
+- Enterprise Apps
 - Integration
 - Digital Transformation
 - Company

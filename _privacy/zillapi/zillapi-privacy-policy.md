@@ -2,43 +2,43 @@
 api_specs:
 - filename: zillapi-account-api-openapi.yml
   format: yaml
-  label: Zillapi Account API
+  label: ZillAPI Account API
   slug: zillapi-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-account-api-openapi.yml
 - filename: zillapi-buildings-api-openapi.yml
   format: yaml
-  label: Zillapi Buildings API
+  label: ZillAPI Buildings API
   slug: zillapi-buildings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-buildings-api-openapi.yml
 - filename: zillapi-jobs-api-openapi.yml
   format: yaml
-  label: Zillapi Jobs API
+  label: ZillAPI Jobs API
   slug: zillapi-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-jobs-api-openapi.yml
 - filename: zillapi-listings-api-openapi.yml
   format: yaml
-  label: Zillapi Listings API
+  label: ZillAPI Listings API
   slug: zillapi-listings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-listings-api-openapi.yml
 - filename: zillapi-properties-api-openapi.yml
   format: yaml
-  label: Zillapi Properties API
+  label: ZillAPI Properties API
   slug: zillapi-properties-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-properties-api-openapi.yml
 - filename: zillapi-search-api-openapi.yml
   format: yaml
-  label: Zillapi Search API
+  label: ZillAPI Search API
   slug: zillapi-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-search-api-openapi.yml
 - filename: zillapi-webhooks-api-openapi.yml
   format: yaml
-  label: Zillapi Webhooks API
+  label: ZillAPI Webhooks API
   slug: zillapi-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-webhooks-api-openapi.yml
@@ -125,7 +125,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Zillapi
 provenance_date: '2026-11-10'
-provider_name: Zillapi
+provider_name: ZillAPI
 provider_slug: zillapi
 slug: zillapi-privacy-policy
 source_date: '2026-11-10'

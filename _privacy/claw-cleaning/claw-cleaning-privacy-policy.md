@@ -80,7 +80,7 @@ synthetic: false
 tags:
 - Cleaning
 - Artificial Intelligence
-- ApartmentService
+- Apartment Service
 - San Francisco
 - Booking
 ---

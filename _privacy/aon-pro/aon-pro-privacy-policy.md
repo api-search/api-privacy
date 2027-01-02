@@ -105,6 +105,6 @@ tags:
 - Artificial Intelligence
 - Commerce
 - Monetization
-- OfferNetwork
+- Offer Network
 - Platform
 ---

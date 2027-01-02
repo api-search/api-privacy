@@ -94,5 +94,5 @@ tags:
 - Healthcare
 - Artificial Intelligence
 - Mental Health
-- SubstanceUse
+- Substance Use
 ---

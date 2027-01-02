@@ -12,18 +12,6 @@ api_specs:
   slug: ppl-london-market-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-document-api-openapi.yml
-- filename: ppl-london-market-health-api-openapi.yml
-  format: yaml
-  label: PPL Health API
-  slug: ppl-london-market-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
-- filename: ppl-london-market-negotiation-api-openapi.yml
-  format: yaml
-  label: PPL Negotiation API
-  slug: ppl-london-market-negotiation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-notification-api-openapi.yml
   format: yaml
   label: PPL Notification API
@@ -72,9 +60,21 @@ api_specs:
   slug: ppl-london-market-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-transaction-api-openapi.yml
+- filename: ppl-london-market-health-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Health API
+  slug: ppl-london-market-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
+- filename: ppl-london-market-negotiation-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Negotiation API
+  slug: ppl-london-market-negotiation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-version-api-openapi.yml
   format: yaml
-  label: PPL Version API
+  label: Placing Platform Limited Version API
   slug: ppl-london-market-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-version-api-openapi.yml
@@ -152,7 +152,7 @@ method: harvested
 model: claude-haiku-5-5
 name: PPL
 provenance_date: '2026-11-10'
-provider_name: PPL
+provider_name: Placing Platform Limited
 provider_slug: ppl-london-market
 slug: ppl-london-market-privacy-policy
 source_date: '2026-11-10'

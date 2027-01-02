@@ -69,5 +69,5 @@ tags:
 - Company
 - Real-Time
 - Feed
-- PubSubHubbub
+- Pub Sub Hubbub
 ---

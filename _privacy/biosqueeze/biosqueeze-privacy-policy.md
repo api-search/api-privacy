@@ -92,7 +92,7 @@ summary_line: 19 quoted statements, read from Biosqueeze's own page on 2026-11-0
 synthetic: false
 tags:
 - Biomineralization
-- SubsurfaceEngineering
+- Subsurface Engineering
 - Energy
 - Defense
 - Mining

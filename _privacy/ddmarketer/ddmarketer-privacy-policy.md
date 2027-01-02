@@ -101,6 +101,6 @@ tags:
 - Company
 - Software-as-a-Service
 - Market Research
-- OpportunityValidation
+- Opportunity Validation
 - AI Integration
 ---

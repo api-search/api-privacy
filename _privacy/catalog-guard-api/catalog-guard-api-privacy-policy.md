@@ -68,12 +68,12 @@ summary_line: 6 quoted statements, read from Catalog Guard API's own page on 202
 synthetic: false
 tags:
 - E-Commerce
-- catalog-validation
+- Catalog Validation
 - Shopify
 - Data Quality
 - CSV validation
-- product-data-qa
-- data-preflight
+- Product Data QA
+- Data Preflight
 - Data Validation
 - Retail
 ---

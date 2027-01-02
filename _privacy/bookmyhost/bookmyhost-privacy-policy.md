@@ -6,12 +6,12 @@ api_specs:
   slug: bookmyhost-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bookmyhost/openapi/_original/bookmyhost-public-openapi.json
-- filename: openapi.json
-  format: json
-  label: BookMyHost AI API (LiteLLM proxy)
+- filename: bookmyhost-ai-inference-openapi.yml
+  format: yaml
+  label: BookMyHost AI Inference API
   slug: bookmyhost-ai-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/bookmyhost/openapi/_original/openapi.json
+  url: https://artifacts.apis.io/bookmyhost/openapi/bookmyhost-ai-inference-openapi.yml
 claim_count: 22
 description: ''
 doc:

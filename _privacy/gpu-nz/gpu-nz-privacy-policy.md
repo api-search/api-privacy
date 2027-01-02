@@ -1,4 +1,41 @@
 ---
+api_specs:
+- filename: gpu-nz-account-api-openapi.yml
+  format: yaml
+  label: gpu.nz Account API
+  slug: gpu-nz-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-account-api-openapi.yml
+- filename: gpu-nz-auth-api-openapi.yml
+  format: yaml
+  label: gpu.nz Auth API
+  slug: gpu-nz-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-auth-api-openapi.yml
+- filename: gpu-nz-catalog-api-openapi.yml
+  format: yaml
+  label: gpu.nz Catalog API
+  slug: gpu-nz-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-catalog-api-openapi.yml
+- filename: gpu-nz-instances-api-openapi.yml
+  format: yaml
+  label: gpu.nz Instances API
+  slug: gpu-nz-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-instances-api-openapi.yml
+- filename: gpu-nz-keys-api-openapi.yml
+  format: yaml
+  label: gpu.nz Keys API
+  slug: gpu-nz-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-keys-api-openapi.yml
+- filename: gpu-nz-ssh-api-openapi.yml
+  format: yaml
+  label: gpu.nz Ssh API
+  slug: gpu-nz-ssh-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gpu-nz/openapi/gpu-nz-ssh-api-openapi.yml
 claim_count: 20
 description: ''
 doc:

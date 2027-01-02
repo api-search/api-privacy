@@ -1,11 +1,59 @@
 ---
 api_specs:
-- filename: microworker-v1-openapi.json
-  format: json
-  label: Microworker API V1 API
-  slug: microworker-api-v1-api
+- filename: microworker-account-api-openapi.yml
+  format: yaml
+  label: Microworker Account API
+  slug: microworker-account-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microworker/openapi/_original/microworker-v1-openapi.json
+  url: https://artifacts.apis.io/microworker/openapi/microworker-account-api-openapi.yml
+- filename: microworker-live-tasks-api-openapi.yml
+  format: yaml
+  label: Microworker Live tasks API
+  slug: microworker-live-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-live-tasks-api-openapi.yml
+- filename: microworker-money-api-openapi.yml
+  format: yaml
+  label: Microworker Money API
+  slug: microworker-money-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-money-api-openapi.yml
+- filename: microworker-orders-api-openapi.yml
+  format: yaml
+  label: Microworker Orders API
+  slug: microworker-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-orders-api-openapi.yml
+- filename: microworker-pricing-api-openapi.yml
+  format: yaml
+  label: Microworker Pricing API
+  slug: microworker-pricing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-pricing-api-openapi.yml
+- filename: microworker-review-api-openapi.yml
+  format: yaml
+  label: Microworker Review API
+  slug: microworker-review-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-review-api-openapi.yml
+- filename: microworker-tasks-api-openapi.yml
+  format: yaml
+  label: Microworker Tasks API
+  slug: microworker-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-tasks-api-openapi.yml
+- filename: microworker-webhook-events-api-openapi.yml
+  format: yaml
+  label: Microworker Webhook events API
+  slug: microworker-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-webhook-events-api-openapi.yml
+- filename: microworker-webhooks-api-openapi.yml
+  format: yaml
+  label: Microworker Webhooks API
+  slug: microworker-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microworker/openapi/microworker-webhooks-api-openapi.yml
 claim_count: 24
 description: ''
 doc:
@@ -109,9 +157,13 @@ stated_fields:
 summary_line: 24 quoted statements, read from Microworker's own page on 2026-11-10.
 synthetic: false
 tags:
-- Marketplace
+- Crowdsourcing
 - Data Entry
-- Testing
-- Surveys
+- Gig Economy
+- Marketplace
+- Microtasks
 - Social Media Engagement
+- Surveys
+- Testing
+- Webhook
 ---

@@ -72,6 +72,6 @@ synthetic: false
 tags:
 - Travel
 - Flights
-- Price-Tracking
+- Price Tracking
 - Data Analytics
 ---

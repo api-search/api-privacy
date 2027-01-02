@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: armature-openapi-generated.yml
+  format: yaml
+  label: Armature API
+  slug: armature-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/armature/openapi/_ae-authored/armature-openapi-generated.yml
 claim_count: 3
 description: ''
 doc:

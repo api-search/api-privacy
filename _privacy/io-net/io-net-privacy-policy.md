@@ -1,4 +1,17 @@
 ---
+api_specs:
+- filename: io-net-guides-openapi-generated.yml
+  format: yaml
+  label: io.net guides API
+  slug: guides-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/io-net/openapi/_ae-authored/io-net-guides-openapi-generated.yml
+- filename: io-net-reference-openapi-generated.yml
+  format: yaml
+  label: io.net reference API
+  slug: reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/io-net/openapi/_ae-authored/io-net-reference-openapi-generated.yml
 claim_count: 23
 description: ''
 doc:

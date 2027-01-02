@@ -96,7 +96,7 @@ tags:
 - Enterprise AI
 - AI Agents
 - RAG
-- Human-in-the-Loop
+- Human-in-the-loop
 - Microsoft 365
 - IT Support
 - Customer Experience

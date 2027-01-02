@@ -215,7 +215,7 @@ summary_line: 26 quoted statements, read from MNTN's own page on 2026-11-10.
 synthetic: false
 tags:
 - Connected TV
-- ctv-advertising
+- Ctv Advertising
 - Advertising
 - Performance Marketing
 - Streaming TV

@@ -81,4 +81,8 @@ tags:
 - Portfolio Management
 - Real Estate Software
 - Valuation
+- Development
+- Feasibility Analysis
+- Real Estate
+- Cash Flow Modeling
 ---

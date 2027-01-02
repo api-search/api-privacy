@@ -93,11 +93,11 @@ synthetic: false
 tags:
 - Company
 - Academic Research
-- research-papers
+- Research Papers
 - Scholarly Publishing
 - Higher Education
 - Open Access
-- academic-social-network
+- Academic Social Network
 - Preprints
-- research-discovery
+- Research Discovery
 ---

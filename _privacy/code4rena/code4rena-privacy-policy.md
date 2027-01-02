@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: code4rena-openapi-generated.yml
+  format: yaml
+  label: Code4rena API
+  slug: code4rena-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/code4rena/openapi/_ae-authored/code4rena-openapi-generated.yml
 claim_count: 5
 description: ''
 doc:

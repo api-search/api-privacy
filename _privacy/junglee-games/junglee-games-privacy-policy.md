@@ -90,7 +90,7 @@ tags:
 - Company
 - Gaming
 - Online Gaming
-- Real-Money Gaming
+- Real Money Gaming
 - Fantasy Sports
 - Rummy
 - Poker

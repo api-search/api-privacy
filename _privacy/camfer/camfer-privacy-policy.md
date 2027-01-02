@@ -63,7 +63,7 @@ tags:
 - Mechanical Engineering
 - Artificial Intelligence
 - Generative Design
-- SolidWorks
+- Solid Works
 - Text-to-CAD
 - Desktop Application
 ---

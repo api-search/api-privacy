@@ -24,6 +24,48 @@ api_specs:
   slug: allagents-app-operator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operator-api-openapi.yml
+- filename: allagents-app-find-api-openapi.yml
+  format: yaml
+  label: allagents Find API
+  slug: allagents-app-find-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-find-api-openapi.yml
+- filename: allagents-app-list-api-openapi.yml
+  format: yaml
+  label: allagents List API
+  slug: allagents-app-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-list-api-openapi.yml
+- filename: allagents-app-operations-api-openapi.yml
+  format: yaml
+  label: allagents Operations API
+  slug: allagents-app-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operations-api-openapi.yml
+- filename: allagents-app-prove-api-openapi.yml
+  format: yaml
+  label: allagents Prove API
+  slug: allagents-app-prove-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-prove-api-openapi.yml
+- filename: allagents-app-reach-api-openapi.yml
+  format: yaml
+  label: allagents Reach API
+  slug: allagents-app-reach-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-reach-api-openapi.yml
+- filename: allagents-app-report-api-openapi.yml
+  format: yaml
+  label: allagents Report API
+  slug: allagents-app-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-report-api-openapi.yml
+- filename: allagents-app-trust-api-openapi.yml
+  format: yaml
+  label: allagents Trust API
+  slug: allagents-app-trust-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-trust-api-openapi.yml
 claim_count: 14
 description: ''
 doc:
@@ -80,7 +122,7 @@ method: harvested
 model: claude-haiku-5-5
 name: allagents
 provenance_date: '2026-11-09'
-provider_name: allagents
+provider_name: AllAgents
 provider_slug: allagents-app
 slug: allagents-app-privacy-policy
 source_date: '2026-11-09'

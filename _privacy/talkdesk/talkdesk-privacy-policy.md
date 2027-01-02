@@ -609,6 +609,6 @@ tags:
 - Telephony
 - Customer Experience
 - Digital Connect
-- AppConnect
+- App Connect
 - Customer Service
 ---

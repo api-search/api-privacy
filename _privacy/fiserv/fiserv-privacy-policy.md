@@ -6,12 +6,6 @@ api_specs:
   slug: payment-events
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/fiserv/asyncapi/fiserv-payment-events-asyncapi.yml
-- filename: fiserv-accounts-api-openapi.yml
-  format: yaml
-  label: Fiserv Accounts API
-  slug: fiserv-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fiserv/openapi/fiserv-accounts-api-openapi.yml
 - filename: fiserv-authorization-api-openapi.yml
   format: yaml
   label: Fiserv Authorization API
@@ -132,12 +126,6 @@ api_specs:
   slug: fiserv-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fiserv/openapi/fiserv-tokens-api-openapi.yml
-- filename: fiserv-transactions-api-openapi.yml
-  format: yaml
-  label: Fiserv Transactions API
-  slug: fiserv-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fiserv/openapi/fiserv-transactions-api-openapi.yml
 - filename: fiserv-transfers-api-openapi.yml
   format: yaml
   label: Fiserv Transfers API
@@ -162,6 +150,18 @@ api_specs:
   slug: fiserv-3d-secure-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fiserv/openapi/fiserv-3d-secure-api-openapi.yml
+- filename: fiserv-accounts-api-openapi.yml
+  format: yaml
+  label: Fiserv Accounts API
+  slug: fiserv-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fiserv/openapi/fiserv-accounts-api-openapi.yml
+- filename: fiserv-transactions-api-openapi.yml
+  format: yaml
+  label: Fiserv Transactions API
+  slug: fiserv-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fiserv/openapi/fiserv-transactions-api-openapi.yml
 claim_count: 27
 description: ''
 doc:
@@ -279,4 +279,7 @@ tags:
 - Wealth Management
 - Fortune 500
 - Payment Processing
+- Merchant Services
+- Financial Services
+- Transaction Processing
 ---

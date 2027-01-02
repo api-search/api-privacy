@@ -1,11 +1,71 @@
 ---
 api_specs:
-- filename: octri-dev-openapi-generated.yml
+- filename: octri-dev-changelog-api-openapi.yml
   format: yaml
-  label: Octri API
-  slug: octri-dev-api
+  label: Octri Changelog API
+  slug: octri-dev-changelog-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/octri-dev/openapi/_ae-authored/octri-dev-openapi-generated.yml
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-changelog-api-openapi.yml
+- filename: octri-dev-docs-api-openapi.yml
+  format: yaml
+  label: Octri Docs API
+  slug: octri-dev-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-docs-api-openapi.yml
+- filename: octri-dev-github-api-openapi.yml
+  format: yaml
+  label: Octri GitHub API
+  slug: octri-dev-github-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-github-api-openapi.yml
+- filename: octri-dev-mcp-api-openapi.yml
+  format: yaml
+  label: Octri MCP API
+  slug: octri-dev-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-mcp-api-openapi.yml
+- filename: octri-dev-meta-api-openapi.yml
+  format: yaml
+  label: Octri Meta API
+  slug: octri-dev-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-meta-api-openapi.yml
+- filename: octri-dev-monitoring-api-openapi.yml
+  format: yaml
+  label: Octri Monitoring API
+  slug: octri-dev-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-monitoring-api-openapi.yml
+- filename: octri-dev-projects-api-openapi.yml
+  format: yaml
+  label: Octri Projects API
+  slug: octri-dev-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-projects-api-openapi.yml
+- filename: octri-dev-sdk-api-openapi.yml
+  format: yaml
+  label: Octri SDK API
+  slug: octri-dev-sdk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-sdk-api-openapi.yml
+- filename: octri-dev-specs-api-openapi.yml
+  format: yaml
+  label: Octri Specs API
+  slug: octri-dev-specs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-specs-api-openapi.yml
+- filename: octri-dev-status-page-api-openapi.yml
+  format: yaml
+  label: Octri Status Page API
+  slug: octri-dev-status-page-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-status-page-api-openapi.yml
+- filename: octri-dev-webhooks-api-openapi.yml
+  format: yaml
+  label: Octri Webhooks API
+  slug: octri-dev-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/octri-dev/openapi/octri-dev-webhooks-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

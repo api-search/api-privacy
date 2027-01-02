@@ -109,7 +109,7 @@ tags:
 - Post‑Production
 - Plugins
 - VST
-- AudioUnit
+- Audio Unit
 - AAX
 - AI Audio
 - Machine Learning Audio

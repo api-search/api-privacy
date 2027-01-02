@@ -95,6 +95,6 @@ tags:
 - Psychiatry
 - Therapy
 - Digital Health
-- Outpatient Care
+- Outpatient-Care
 - Insurance
 ---

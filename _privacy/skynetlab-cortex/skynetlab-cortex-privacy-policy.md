@@ -93,7 +93,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- SemanticMemory
+- Semantic Memory
 - ChatGPTConnector
 - Infrastructure
 ---

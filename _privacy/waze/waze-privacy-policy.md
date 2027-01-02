@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: waze-openapi-generated.yml
+  format: yaml
+  label: Waze API
+  slug: waze-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/waze/openapi/_ae-authored/waze-openapi-generated.yml
 claim_count: 25
 description: ''
 doc:

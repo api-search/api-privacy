@@ -196,7 +196,7 @@ tags:
 - Market Data
 - Venture Capital
 - Company Data
-- investor-data
+- Investor Data
 - Funding Rounds
 - Pricing Data
 - Financial Data

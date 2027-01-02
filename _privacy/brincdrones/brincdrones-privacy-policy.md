@@ -82,7 +82,7 @@ synthetic: false
 tags:
 - Company
 - Drone
-- AerialSurvey
+- Aerial Survey
 - Inspection
 - Delivery
 - Technology

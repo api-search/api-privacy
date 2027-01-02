@@ -80,11 +80,11 @@ tags:
 - WHOIS
 - RDAP
 - Domain Search
-- batch-lookup
+- Batch Lookup
 - CLI
 - Agent Tooling
 - Agent Skills
-- Llms.txt
+- llms.txt
 - Developer Tools
 - Domain Intelligence
 ---

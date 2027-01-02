@@ -84,7 +84,7 @@ tags:
 - Astrology
 - Vedic
 - WhatsApp
-- BirthChart
+- Birth Chart
 - Personal Readings
 - Company
 ---

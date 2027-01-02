@@ -91,7 +91,7 @@ synthetic: false
 tags:
 - Company
 - M&A
-- InvestmentBank
+- Investment Bank
 - Small Business
 - Advisory
 ---

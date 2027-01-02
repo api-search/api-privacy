@@ -18,18 +18,66 @@ api_specs:
   slug: audit-domains-bulk-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-bulk-api-openapi.yml
-- filename: audit-domains-machine-api-openapi.yml
-  format: yaml
-  label: audit.domains Machine API
-  slug: audit-domains-machine-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-machine-api-openapi.yml
 - filename: audit-domains-sales-api-openapi.yml
   format: yaml
   label: audit.domains Sales API
   slug: audit-domains-sales-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-sales-api-openapi.yml
+- filename: audit-domains-domains-api-openapi.yml
+  format: yaml
+  label: audit.domains Domain Reports API
+  slug: audit-domains-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-domains-api-openapi.yml
+- filename: audit-domains-expiring-api-openapi.yml
+  format: yaml
+  label: audit.domains Expiring Domains API
+  slug: audit-domains-expiring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-expiring-api-openapi.yml
+- filename: audit-domains-awards-api-openapi.yml
+  format: yaml
+  label: audit.domains Government Awards API
+  slug: audit-domains-awards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-awards-api-openapi.yml
+- filename: audit-domains-catalog-api-openapi.yml
+  format: yaml
+  label: audit.domains Government Catalog API
+  slug: audit-domains-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-catalog-api-openapi.yml
+- filename: audit-domains-packets-api-openapi.yml
+  format: yaml
+  label: audit.domains Government Award Packets API
+  slug: audit-domains-packets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-packets-api-openapi.yml
+- filename: audit-domains-wallet-api-openapi.yml
+  format: yaml
+  label: audit.domains Government Wallet API
+  slug: audit-domains-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-wallet-api-openapi.yml
+- filename: audit-domains-watch-api-openapi.yml
+  format: yaml
+  label: audit.domains Watch API
+  slug: audit-domains-watch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-watch-api-openapi.yml
+- filename: audit-domains-market-events-asyncapi.yml
+  format: yaml
+  label: audit.domains Marketplace Change Feed
+  slug: audit-domains-market-events-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/audit-domains/asyncapi/audit-domains-market-events-asyncapi.yml
+- filename: audit-domains-machine-api-openapi.yml
+  format: yaml
+  label: audit.domains Machine API
+  slug: audit-domains-machine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-machine-api-openapi.yml
 claim_count: 25
 description: ''
 doc:
@@ -138,4 +186,11 @@ tags:
 - Valuation
 - Analytics
 - Portfolio
+- Domain Appraisal
+- Marketplace
+- Valuation Tools
+- Verifiable Certificates
+- x402
+- MCP
+- AI Agents
 ---

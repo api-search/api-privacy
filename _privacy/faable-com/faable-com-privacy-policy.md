@@ -127,7 +127,7 @@ summary_line: 31 quoted statements, read from Faable's own page on 2026-11-09.
 synthetic: false
 tags:
 - Cloud
-- ZeroOps
+- Zero Ops
 - Hosting
 - Identity
 - GDPR

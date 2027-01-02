@@ -90,6 +90,6 @@ synthetic: false
 tags:
 - Finance
 - Solana
-- TradingBots
+- Trading Bots
 - Analytics
 ---

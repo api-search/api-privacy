@@ -100,7 +100,7 @@ summary_line: 22 quoted statements, read from BlinkHub Korea's own page on 2026-
 synthetic: false
 tags:
 - Artificial Intelligence
-- PressRelease
+- Press Release
 - Media Distribution
 - SEO
 - Automation

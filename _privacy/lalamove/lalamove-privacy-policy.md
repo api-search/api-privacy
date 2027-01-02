@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: lalamove-openapi-generated.yml
+  format: yaml
+  label: Lalamove API
+  slug: lalamove-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lalamove/openapi/_ae-authored/lalamove-openapi-generated.yml
 claim_count: 21
 description: ''
 doc:

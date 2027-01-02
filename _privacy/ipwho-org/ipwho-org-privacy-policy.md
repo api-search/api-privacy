@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: ipwho-org-openapi-generated.yml
+- filename: ipwho-org-openapi.yml
   format: yaml
   label: IPWho.org API
   slug: ipwho-org-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/ipwho-org/openapi/_ae-authored/ipwho-org-openapi-generated.yml
+  url: https://artifacts.apis.io/ipwho-org/openapi/ipwho-org-openapi.yml
 claim_count: 21
 description: ''
 doc:

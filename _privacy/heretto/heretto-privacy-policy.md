@@ -104,7 +104,7 @@ summary_line: 21 quoted statements, read from Heretto's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- ContentOps
+- Content Ops
 - Documentation
 - Artificial Intelligence
 - Collaboration

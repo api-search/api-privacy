@@ -96,8 +96,8 @@ summary_line: 21 quoted statements, read from Campusexplorer's own page on 2026-
 synthetic: false
 tags:
 - Education
-- CollegeSearch
+- College Search
 - E-Learning
-- HigherEd
-- StudentResources
+- Higher ED
+- Student Resources
 ---

@@ -99,13 +99,13 @@ stated_fields:
 summary_line: 23 quoted statements, read from Xelta - Create Images, Videos & More with Generative AI's own page on 2026-11-10.
 synthetic: false
 tags:
-- ai-image
+- AI Image
 - AI Video
 - AI Audio
 - Generative AI
 - Video Editing
 - Marketing Ads
-- social-automation
+- Social Automation
 - MCP
 - Agent-Native
 - Content Creation
@@ -114,5 +114,5 @@ tags:
 - Marketing Automation
 - Social Media Content
 - Website Builder
-- credit-based-pricing
+- Credit-based Pricing
 ---

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: toutiao-openapi-generated.yml
+  format: yaml
+  label: Toutiao API
+  slug: toutiao-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/toutiao/openapi/_ae-authored/toutiao-openapi-generated.yml
 claim_count: 19
 description: ''
 doc:

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: hoppscotch-openapi-generated.yml
+  format: yaml
+  label: Hoppscotch API
+  slug: hoppscotch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hoppscotch/openapi/_ae-authored/hoppscotch-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:

@@ -135,7 +135,7 @@ method: harvested
 model: claude-haiku-5-5
 name: mailfloss
 provenance_date: '2026-11-10'
-provider_name: Mailfloss
+provider_name: mailfloss
 provider_slug: mailfloss
 slug: mailfloss-privacy-policy
 source_date: '2026-11-10'

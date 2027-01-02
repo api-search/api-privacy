@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: admakeai-openapi.yml
+  format: yaml
+  label: AdMakeAI REST API
+  slug: admakeai-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/admakeai/openapi/admakeai-openapi.yml
 claim_count: 21
 description: ''
 doc:

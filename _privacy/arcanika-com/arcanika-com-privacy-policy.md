@@ -100,7 +100,7 @@ summary_line: 23 quoted statements, read from Arcanika's own page on 2026-11-09.
 synthetic: false
 tags:
 - Tarot
-- divination
+- Divination
 - Astrology
 - Numerology
 - Human Design

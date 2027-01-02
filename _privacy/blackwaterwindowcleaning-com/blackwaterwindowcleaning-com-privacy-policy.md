@@ -72,7 +72,7 @@ summary_line: 11 quoted statements, read from Black Water Window Cleaning's own 
 synthetic: false
 tags:
 - Company
-- WindowCleaning
+- Window Cleaning
 - Residential
 - Commercial
 - Florida

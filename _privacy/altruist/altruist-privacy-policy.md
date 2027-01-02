@@ -210,6 +210,18 @@ api_specs:
   slug: altruist-user-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/altruist/openapi/altruist-user-profile-api-openapi.yml
+- filename: altruist-demo-pre-release-api-openapi.yml
+  format: yaml
+  label: Altruist Demo Pre-Release API
+  slug: altruist-demo-pre-release-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-demo-pre-release-api-openapi.yml
+- filename: altruist-health-api-openapi.yml
+  format: yaml
+  label: Altruist Health API
+  slug: altruist-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-health-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

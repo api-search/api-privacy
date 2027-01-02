@@ -238,7 +238,7 @@ stated_fields:
 summary_line: 23 quoted statements, read from AgentTool's own page on 2026-11-09.
 synthetic: false
 tags:
-- AgentTool
+- Agent Tool
 - Decentralized
 - Privacy
 - Collaboration

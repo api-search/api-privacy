@@ -98,7 +98,7 @@ summary_line: 24 quoted statements, read from 3DOptix's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- OpticalDesign
+- Optical Design
 - Simulation
 - Cloud Software
 - Engineering

@@ -58,7 +58,7 @@ summary_line: 6 quoted statements, read from JevAPI's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- DecisionModel
+- Decision-Model
 - Software
-- DeveloperGuide
+- Developer Guide
 ---

@@ -95,6 +95,6 @@ tags:
 - Games
 - Browser
 - Indie
-- AI-Generated
+- AI-generated
 - Free
 ---

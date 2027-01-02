@@ -90,7 +90,7 @@ summary_line: 19 quoted statements, read from Autogenai's own page on 2026-11-09
 synthetic: false
 tags:
 - Artificial Intelligence
-- ProposalWriting
+- Proposal Writing
 - Enterprise
 - Government
 - Software-as-a-Service

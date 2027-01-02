@@ -106,5 +106,5 @@ tags:
 - Artificial Intelligence
 - Drug Discovery
 - Precision Medicine
-- BrainCancer
+- Brain Cancer
 ---

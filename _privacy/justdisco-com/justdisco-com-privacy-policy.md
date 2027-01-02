@@ -96,7 +96,7 @@ summary_line: 22 quoted statements, read from Disco's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- EventTech
+- Event Tech
 - Audience Engagement
 - Real-Time Analytics
 - Ticketing

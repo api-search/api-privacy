@@ -104,7 +104,7 @@ summary_line: 14 quoted statements, read from BetterMenu's own page on 2026-11-0
 synthetic: false
 tags:
 - Food Tech
-- RecipeFormulation
+- Recipe Formulation
 - FDA Compliance
 - Software-as-a-Service
 - Cloud

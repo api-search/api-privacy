@@ -130,7 +130,7 @@ tags:
 - AdTech
 - Contextual Advertising
 - Brand Safety
-- content-classification
+- Content Classification
 - Computer Vision
 - Natural Language Processing
 - Video Analysis
@@ -138,6 +138,6 @@ tags:
 - Connected TV
 - Header Bidding
 - Programmatic Advertising
-- iab-taxonomy
+- Iab Taxonomy
 - Content Moderation
 ---

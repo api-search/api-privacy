@@ -111,7 +111,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Collaboration
-- AppHosting
+- App Hosting
 - Low-Code
 - Productivity
 ---

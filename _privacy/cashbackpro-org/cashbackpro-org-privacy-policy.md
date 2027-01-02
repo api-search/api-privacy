@@ -110,7 +110,7 @@ synthetic: false
 tags:
 - Cashback
 - Affiliates
-- AliExpress
+- Ali Express
 - Rewards
 - E-Commerce
 ---

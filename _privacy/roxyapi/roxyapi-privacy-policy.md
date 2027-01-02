@@ -237,7 +237,7 @@ tags:
 - Human Design
 - Forecast
 - Biorhythm
-- I-Ching
+- iching
 - Crystals
 - Dreams
 - Angel Numbers
@@ -246,11 +246,11 @@ tags:
 - Vastu
 - Kabbalah
 - Ayurveda
-- spiritual
+- Spiritual
 - Wellness
 - MCP Server
 - OpenAPI
-- Llms.txt
+- llms.txt
 - Agent-Native
 - A2A
 ---

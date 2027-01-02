@@ -160,7 +160,7 @@ summary_line: 22 quoted statements, read from Amazon CloudTrail's own page on 20
 synthetic: false
 tags:
 - Amazon Web Services
-- CloudTrail
+- Cloud Trail
 - Audit
 - Compliance
 - Governance

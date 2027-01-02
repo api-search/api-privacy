@@ -92,5 +92,8 @@ stated_fields:
 summary_line: 19 quoted statements, read from American Well's own page on 2026-11-09.
 synthetic: false
 tags:
-- Company
+- Telehealth
+- Healthcare
+- Virtual Care
+- Amwell
 ---

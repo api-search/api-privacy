@@ -90,7 +90,7 @@ stated_fields:
 summary_line: 21 quoted statements, read from BraFinder's own page on 2026-11-09.
 synthetic: false
 tags:
-- BraFinder
+- Bra Finder
 - E-Commerce
 - Fashion
 - Size‑finder

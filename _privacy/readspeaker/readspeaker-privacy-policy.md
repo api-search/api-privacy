@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: readspeaker-openapi-generated.yml
+  format: yaml
+  label: ReadSpeaker API
+  slug: readspeaker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/readspeaker/openapi/_ae-authored/readspeaker-openapi-generated.yml
 claim_count: 19
 description: ''
 doc:

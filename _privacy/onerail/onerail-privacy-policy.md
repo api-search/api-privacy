@@ -548,7 +548,7 @@ tags:
 - Logistics
 - Supply Chain
 - Route Optimization
-- courier-network
+- Courier Network
 - Shipping
 - Fleet Management
 - Transportation

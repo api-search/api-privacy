@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: sportsapis-dev-openapi-generated.yml
-  format: yaml
-  label: SportsAPIs.dev API
-  slug: sportsapis-dev-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsapis-dev/openapi/_ae-authored/sportsapis-dev-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:
@@ -93,4 +86,6 @@ tags:
 - Odds
 - Data
 - Gambling
+- Directory
+- MCP
 ---

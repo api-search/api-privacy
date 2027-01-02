@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: harmonic-openapi-generated.yml
+  format: yaml
+  label: Harmonic API
+  slug: harmonic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/harmonic/openapi/_ae-authored/harmonic-openapi-generated.yml
 claim_count: 26
 description: ''
 doc:

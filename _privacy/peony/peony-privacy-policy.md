@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: peony-openapi-generated.yml
+  format: yaml
+  label: Peony API
+  slug: peony-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peony/openapi/_ae-authored/peony-openapi-generated.yml
 claim_count: 23
 description: ''
 doc:

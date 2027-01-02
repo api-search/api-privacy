@@ -625,6 +625,6 @@ tags:
 - Construction
 - Asset Management
 - Geospatial
-- iTwin
-- iModel
+- I Twin
+- I Model
 ---

@@ -97,7 +97,7 @@ synthetic: false
 tags:
 - Company
 - Messaging
-- iMessage
+- I Message
 - Communications
 - Webhook
 - CRM Integration

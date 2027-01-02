@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: glama-ai-openapi-generated.yml
+  format: yaml
+  label: Glama API
+  slug: glama-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/glama-ai/openapi/_ae-authored/glama-ai-openapi-generated.yml
 claim_count: 19
 description: ''
 doc:

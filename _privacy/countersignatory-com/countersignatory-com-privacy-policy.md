@@ -96,7 +96,7 @@ summary_line: 19 quoted statements, read from Countersignatory's own page on 202
 synthetic: false
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - AI Agents
 - Human Verification
 - Marketplace

@@ -326,7 +326,7 @@ stated_fields:
 summary_line: 21 quoted statements, read from creator-api-com's own page on 2026-11-09.
 synthetic: false
 tags:
-- OnlyFans
+- Only Fans
 - Fansly
 - Fanvue
 - 4based

@@ -81,7 +81,7 @@ synthetic: false
 tags:
 - Healthcare
 - Artificial Intelligence
-- ProviderAnalytics
+- Provider Analytics
 - Network Optimization
 - Medicare
 - Medicaid

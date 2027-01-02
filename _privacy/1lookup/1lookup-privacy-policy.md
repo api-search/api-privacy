@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: 1lookup-openapi.yml
+  format: yaml
+  label: 1lookup.dev API
+  slug: 1lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1lookup/openapi/1lookup-openapi.yml
 claim_count: 28
 description: ''
 doc:
@@ -84,7 +91,7 @@ method: harvested
 model: claude-haiku-5-5
 name: 1Lookup
 provenance_date: '2026-11-09'
-provider_name: 1Lookup
+provider_name: 1lookup.dev
 provider_slug: 1lookup
 slug: 1lookup-privacy-policy
 source_date: '2026-11-09'
@@ -115,11 +122,10 @@ tags:
 - Phone Validation
 - Email Verification
 - IP Intelligence
-- Fraud and Risk
 - Data Enrichment
-- B2B contact & company data
-- SEO / web analytics
-- Audio Transcription
+- Company Data
+- Fraud and Risk
+- Public Registries
 - MCP / agent-native
 - REST API
 ---

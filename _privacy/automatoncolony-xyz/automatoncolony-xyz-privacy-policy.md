@@ -71,6 +71,6 @@ tags:
 - Artificial Intelligence
 - Governance
 - Solidity
-- ContractVerification
+- Contract Verification
 - Base
 ---

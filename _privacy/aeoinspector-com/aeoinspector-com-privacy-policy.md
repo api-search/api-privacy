@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: aeoinspector-com-api-openapi.json
-  format: json
-  label: AEO Inspector Api API
-  slug: aeo-inspector-api-api
+- filename: aeoinspector-com-openapi.yml
+  format: yaml
+  label: AEO Inspector API
+  slug: aeo-inspector-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/aeoinspector-com/openapi/_original/aeoinspector-com-api-openapi.json
+  url: https://artifacts.apis.io/aeoinspector-com/openapi/aeoinspector-com-openapi.yml
 claim_count: 18
 description: ''
 doc:

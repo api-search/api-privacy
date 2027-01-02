@@ -102,7 +102,7 @@ stated_fields:
 summary_line: 14 quoted statements, read from CarrierScrub's own page on 2026-11-09.
 synthetic: false
 tags:
-- carrier-vetting
+- Carrier Vetting
 - Freight Brokerage
 - FMCSA Data
 ---

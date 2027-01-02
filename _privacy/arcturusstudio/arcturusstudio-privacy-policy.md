@@ -104,7 +104,7 @@ synthetic: false
 tags:
 - Company
 - Sports
-- 3DVideo
+- 3D Video
 - Artificial Intelligence
 - Broadcasting
 - Data Analytics

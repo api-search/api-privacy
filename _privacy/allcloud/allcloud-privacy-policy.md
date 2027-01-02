@@ -46,7 +46,7 @@ summary_line: 2 quoted statements, read from Allcloud's own page on 2026-11-09.
 synthetic: false
 tags:
 - Managed Service
-- Cloud_platforms
+- Cloud Platforms
 - Security
 - Financial Services
 - Manufacturing

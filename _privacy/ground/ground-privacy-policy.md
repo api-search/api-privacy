@@ -70,7 +70,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Ground
 provenance_date: '2026-11-09'
-provider_name: Ground
+provider_name: Ground News
 provider_slug: ground
 slug: ground-privacy-policy
 source_date: '2026-11-09'

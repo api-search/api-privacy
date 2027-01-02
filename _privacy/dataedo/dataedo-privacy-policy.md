@@ -6,12 +6,6 @@ api_specs:
   slug: dataedo-public-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dataedo/openapi/dataedo-public-api-openapi.yml
-- filename: dataedo-public-api-openapi.yml
-  format: yaml
-  label: Dataedo Public API
-  slug: dataedo-public-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dataedo/openapi/dataedo-public-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

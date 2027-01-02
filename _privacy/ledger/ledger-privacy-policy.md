@@ -312,7 +312,7 @@ tags:
 - Digital Assets
 - Hardware Wallet
 - Self-Custody
-- institutional-custody
+- Institutional Custody
 - Blockchain
 - Payments
 - Staking

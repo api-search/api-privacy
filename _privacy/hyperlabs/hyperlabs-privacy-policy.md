@@ -350,12 +350,12 @@ stated_fields:
 summary_line: 18 quoted statements, read from HYPERLABS's own page on 2026-11-09.
 synthetic: false
 tags:
-- signal-integrity
+- Signal Integrity
 - Test and Measurement
 - Electronic Components
 - Instrumentation
-- time-domain-reflectometry
-- high-speed-digital
+- Time Domain Reflectometry
+- High Speed Digital
 - Datacom
 - Hardware
 - gRPC

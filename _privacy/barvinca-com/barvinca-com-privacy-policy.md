@@ -107,7 +107,7 @@ summary_line: 23 quoted statements, read from Barvinca's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- BulkUserManagement
+- Bulk User Management
 - Autodesk
 - BIM360
 - Automation

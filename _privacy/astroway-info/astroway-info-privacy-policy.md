@@ -124,5 +124,5 @@ tags:
 - Horoscope
 - Natal Chart
 - Ukrainian
-- OnlinePortal
+- Online Portal
 ---

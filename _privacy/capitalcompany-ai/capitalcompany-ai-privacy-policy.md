@@ -109,5 +109,5 @@ tags:
 - Fund Administration
 - SPV
 - Investment
-- CapitalManagement
+- Capital Management
 ---

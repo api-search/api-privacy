@@ -130,6 +130,6 @@ synthetic: false
 tags:
 - Company
 - Fraud Prevention
-- TrustIntelligence
+- Trust Intelligence
 - Security
 ---

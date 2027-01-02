@@ -166,6 +166,6 @@ tags:
 - OTT
 - CTV
 - Local News
-- content-api
+- Content API
 - Fortune 500
 ---

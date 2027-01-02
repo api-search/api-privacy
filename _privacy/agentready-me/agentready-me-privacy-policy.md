@@ -93,7 +93,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Agent Readiness
-- WebAudit
+- Web Audit
 - SEO
 - Platform
 ---

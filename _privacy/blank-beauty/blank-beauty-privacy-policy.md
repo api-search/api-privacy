@@ -85,7 +85,7 @@ synthetic: false
 tags:
 - Company
 - Beauty
-- NailPolish
+- Nail Polish
 - E-Commerce
 - Vegan
 ---

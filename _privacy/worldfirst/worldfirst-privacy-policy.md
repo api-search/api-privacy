@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: worldfirst-openapi-generated.yml
+  format: yaml
+  label: WorldFirst API
+  slug: worldfirst-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldfirst/openapi/_ae-authored/worldfirst-openapi-generated.yml
 claim_count: 22
 description: ''
 doc:

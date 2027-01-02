@@ -103,5 +103,5 @@ tags:
 - Software-as-a-Service
 - Cloud
 - Productivity
-- CustomDomain
+- Custom-Domain
 ---

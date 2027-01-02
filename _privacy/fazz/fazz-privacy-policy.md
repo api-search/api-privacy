@@ -104,6 +104,6 @@ tags:
 - Business Banking
 - Disbursements
 - Southeast Asia
-- PayNow
+- Pay Now
 - Virtual Accounts
 ---

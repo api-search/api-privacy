@@ -74,9 +74,9 @@ stated_fields:
 summary_line: 14 quoted statements, read from CarShake's own page on 2026-11-09.
 synthetic: false
 tags:
-- CarShake
+- Car Shake
 - Valet
-- DamageProtection
+- Damage Protection
 - Mobile App
 - Insurance
 ---

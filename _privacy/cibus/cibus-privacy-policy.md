@@ -84,6 +84,6 @@ tags:
 - Company
 - Agriculture
 - Biotechnology
-- PrecisionBreeding
+- Precision Breeding
 - Sustainable Food
 ---

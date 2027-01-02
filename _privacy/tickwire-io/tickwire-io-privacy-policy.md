@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: tickwire-io-openapi.yml
+  format: yaml
+  label: Tickwire API
+  slug: tickwire-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tickwire-io/openapi/tickwire-io-openapi.yml
 claim_count: 24
 description: ''
 doc:
@@ -105,5 +112,5 @@ tags:
 - Company
 - Finance
 - Trading
-- MetaTrader
+- Meta Trader
 ---

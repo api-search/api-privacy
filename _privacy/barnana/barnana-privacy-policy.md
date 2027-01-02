@@ -69,7 +69,7 @@ stated_fields:
 summary_line: 9 quoted statements, read from Barnana's own page on 2026-11-09.
 synthetic: false
 tags:
-- SnackFood
+- Snack Food
 - Sustainable
 - Organic
 - Plant-Based

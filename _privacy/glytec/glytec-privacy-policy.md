@@ -68,7 +68,7 @@ tags:
 - Clinical Decision Support
 - Diabetes
 - Insulin Management
-- glycemic-management
+- Glycemic Management
 - Hospitals
 - EHR Integration
 - HL7

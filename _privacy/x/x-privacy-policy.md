@@ -138,6 +138,12 @@ api_specs:
   slug: x-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/x/openapi/x-webhooks-api-openapi.yml
+- filename: x-oauth-1-0a-api-openapi.yml
+  format: yaml
+  label: X OAuth 1.0a API
+  slug: x-oauth-1-0a-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/x/openapi/x-oauth-1-0a-api-openapi.yml
 claim_count: 25
 description: ''
 doc:

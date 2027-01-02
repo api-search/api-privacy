@@ -258,6 +258,24 @@ api_specs:
   slug: nylas-notetaker-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nylas/openapi/nylas-notetaker-configurations-api-openapi.yml
+- filename: nylas-send-alerts-api-openapi.yml
+  format: yaml
+  label: Nylas Send alerts API
+  slug: nylas-send-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nylas/openapi/nylas-send-alerts-api-openapi.yml
+- filename: nylas-send-events-api-openapi.yml
+  format: yaml
+  label: Nylas Send events API
+  slug: nylas-send-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nylas/openapi/nylas-send-events-api-openapi.yml
+- filename: nylas-tracking-events-api-openapi.yml
+  format: yaml
+  label: Nylas Tracking events API
+  slug: nylas-tracking-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nylas/openapi/nylas-tracking-events-api-openapi.yml
 claim_count: 26
 description: ''
 doc:

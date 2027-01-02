@@ -170,7 +170,7 @@ tags:
 - Amazon Web Services
 - Caching
 - Database
-- ElastiCache
+- Elasti Cache
 - In-Memory
 - Memcached
 - Redis

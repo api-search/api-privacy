@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: stackin-io-openapi-generated.yml
+- filename: stackin-io-openapi.yml
   format: yaml
-  label: stackin-io API
+  label: Stackin API
   slug: stackin-io-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/stackin-io/openapi/_ae-authored/stackin-io-openapi-generated.yml
+  url: https://artifacts.apis.io/stackin-io/openapi/stackin-io-openapi.yml
 claim_count: 16
 description: ''
 doc:
@@ -67,7 +67,7 @@ method: harvested
 model: claude-haiku-5-5
 name: stackin-io
 provenance_date: '2026-11-10'
-provider_name: stackin-io
+provider_name: Stackin
 provider_slug: stackin-io
 slug: stackin-io-privacy-policy
 source_date: '2026-11-10'

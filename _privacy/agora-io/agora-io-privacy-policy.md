@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: agora-io-openapi-generated.yml
+  format: yaml
+  label: Agora API
+  slug: agora-io-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agora-io/openapi/_ae-authored/agora-io-openapi-generated.yml
 claim_count: 24
 description: ''
 doc:

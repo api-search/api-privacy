@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: cinemark-holdings-openapi-generated.yml
+  format: yaml
+  label: Cinemark Holdings API
+  slug: cinemark-holdings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cinemark-holdings/openapi/_ae-authored/cinemark-holdings-openapi-generated.yml
 claim_count: 21
 description: ''
 doc:

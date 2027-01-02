@@ -36,6 +36,24 @@ api_specs:
   slug: musixmatch-track-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/musixmatch/openapi/musixmatch-track-api-openapi.yml
+- filename: musixmatch-charts-api-openapi.yml
+  format: yaml
+  label: Musixmatch Charts API
+  slug: musixmatch-charts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/musixmatch/openapi/musixmatch-charts-api-openapi.yml
+- filename: musixmatch-enterprise-api-openapi.yml
+  format: yaml
+  label: Musixmatch Enterprise API
+  slug: musixmatch-enterprise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/musixmatch/openapi/musixmatch-enterprise-api-openapi.yml
+- filename: musixmatch-matcher-api-openapi.yml
+  format: yaml
+  label: Musixmatch Matcher API
+  slug: musixmatch-matcher-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/musixmatch/openapi/musixmatch-matcher-api-openapi.yml
 claim_count: 18
 description: ''
 doc:
@@ -128,4 +146,8 @@ tags:
 - Lyrics
 - Music
 - Translation
+- Data
+- Royalties
+- Catalog
+- Music Tech
 ---

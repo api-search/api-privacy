@@ -285,4 +285,7 @@ synthetic: false
 tags:
 - Health
 - Public APIs
+- Digital Health
+- Healthcare Platform
+- Interoperability
 ---

@@ -90,12 +90,6 @@ api_specs:
   slug: agicap-clients-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-clients-api-openapi.yml
-- filename: agicap-connections-api-openapi.yml
-  format: yaml
-  label: Agicap Connections API
-  slug: agicap-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
 - filename: agicap-cookies-api-openapi.yml
   format: yaml
   label: Agicap Cookies API
@@ -228,12 +222,6 @@ api_specs:
   slug: agicap-purchase-journal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-journal-api-openapi.yml
-- filename: agicap-purchase-orders-api-openapi.yml
-  format: yaml
-  label: Agicap Purchase Orders API
-  slug: agicap-purchase-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 - filename: agicap-redirects-api-openapi.yml
   format: yaml
   label: Agicap Redirects API
@@ -312,6 +300,18 @@ api_specs:
   slug: agicap-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-webhooks-api-openapi.yml
+- filename: agicap-connections-api-openapi.yml
+  format: yaml
+  label: Agicap Connections API
+  slug: agicap-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
+- filename: agicap-purchase-orders-api-openapi.yml
+  format: yaml
+  label: Agicap Purchase Orders API
+  slug: agicap-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 claim_count: 29
 description: ''
 doc:

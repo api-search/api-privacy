@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: adradarmcp-cloud-ads-api-openapi.yml
+  format: yaml
+  label: AdRadar Ads API
+  slug: adradarmcp-cloud-ads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adradarmcp-cloud/openapi/adradarmcp-cloud-ads-api-openapi.yml
 claim_count: 15
 description: ''
 doc:

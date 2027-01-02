@@ -137,4 +137,10 @@ tags:
 - Residential
 - Self Storage
 - Senior Living
+- Canada
+- Rentals
+- Affordable Housing
+- Tenancy
+- Payments
+- Artificial Intelligence
 ---

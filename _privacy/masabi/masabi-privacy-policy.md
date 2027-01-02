@@ -87,6 +87,6 @@ tags:
 - Company
 - Transit
 - Software-as-a-Service
-- MobileTicketing
+- Mobile Ticketing
 - Open Payments
 ---

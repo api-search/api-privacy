@@ -102,6 +102,18 @@ api_specs:
   slug: citeladder-com-visibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-visibility-api-openapi.yml
+- filename: citeladder-com-rank-tracking-api-openapi.yml
+  format: yaml
+  label: CiteLadder Rank Tracking API
+  slug: citeladder-com-rank-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-rank-tracking-api-openapi.yml
+- filename: citeladder-com-urls-api-openapi.yml
+  format: yaml
+  label: CiteLadder URLs API
+  slug: citeladder-com-urls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-urls-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

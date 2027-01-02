@@ -232,7 +232,7 @@ tags:
 - Surveys
 - User Research
 - Marketing Analytics
-- ai-personas
+- AI Personas
 - MCP
 - Agent-Native
 - GDPR

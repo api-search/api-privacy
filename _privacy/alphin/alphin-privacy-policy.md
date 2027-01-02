@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: alphin-sample-api-openapi.yml
+  format: yaml
+  label: alphin Sample API
+  slug: alphin-sample-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphin/openapi/alphin-sample-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

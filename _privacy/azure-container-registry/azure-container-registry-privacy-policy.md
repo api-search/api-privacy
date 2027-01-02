@@ -102,6 +102,18 @@ api_specs:
   slug: azure-container-registry-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-tokens-api-openapi.yml
+- filename: azure-container-registry-repositories-api-openapi.yml
+  format: yaml
+  label: Azure Container Registry Repositories API
+  slug: azure-container-registry-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-repositories-api-openapi.yml
+- filename: azure-container-registry-tags-api-openapi.yml
+  format: yaml
+  label: Azure Container Registry Tags API
+  slug: azure-container-registry-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-tags-api-openapi.yml
 - filename: azure-container-registry-private-endpoint-connections-api-openapi.yml
   format: yaml
   label: Azure Container Registry Private Endpoint Connections API

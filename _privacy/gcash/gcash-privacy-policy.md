@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: gcash-openapi-generated.yml
+  format: yaml
+  label: GCash API
+  slug: gcash-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcash/openapi/_ae-authored/gcash-openapi-generated.yml
 claim_count: 12
 description: ''
 doc:

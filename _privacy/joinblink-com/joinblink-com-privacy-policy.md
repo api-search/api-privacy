@@ -161,7 +161,7 @@ synthetic: false
 tags:
 - Company
 - Employee Experience
-- MobileFirst
+- Mobile First
 - Frontline Workers
 - Communications
 ---

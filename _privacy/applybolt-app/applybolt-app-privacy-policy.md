@@ -91,7 +91,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Job Search
-- ResumeAutomation
+- Resume Automation
 - Careers
 - Hiring
 ---

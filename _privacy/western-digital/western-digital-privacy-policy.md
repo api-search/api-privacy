@@ -139,4 +139,11 @@ summary_line: 21 quoted statements, read from Western Digital's own page on 2026
 synthetic: false
 tags:
 - Fortune 500
+- Storage
+- Hard Drives
+- Data Center
+- Gaming
+- Surveillance
+- Enterprise
+- NAS - Fortune 500
 ---

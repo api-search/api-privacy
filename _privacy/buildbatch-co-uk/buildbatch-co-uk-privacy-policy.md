@@ -103,7 +103,7 @@ synthetic: false
 tags:
 - Home Improvement
 - DIY
-- MaterialsCalculator
+- Materials Calculator
 - United Kingdom
 - Construction
 ---

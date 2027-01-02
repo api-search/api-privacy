@@ -18,6 +18,12 @@ api_specs:
   slug: photon-onboarding-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/photon/openapi/photon-onboarding-api-openapi.yml
+- filename: photon-graph-ql-api-openapi.yml
+  format: yaml
+  label: Photon Graph QL API
+  slug: photon-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/photon/openapi/photon-graph-ql-api-openapi.yml
 claim_count: 20
 description: ''
 doc:
@@ -90,7 +96,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Photon
 provenance_date: '2026-11-10'
-provider_name: Photon
+provider_name: Photon Health
 provider_slug: photon
 slug: photon-privacy-policy
 source_date: '2026-11-10'

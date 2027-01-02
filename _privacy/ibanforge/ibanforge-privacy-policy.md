@@ -169,8 +169,15 @@ summary_line: 27 quoted statements, read from IBANforge's own page on 2026-11-09
 synthetic: false
 tags:
 - Finance
-- Banking
 - Compliance
 - MCP
 - A2A
+- IBAN Validation
+- BIC
+- SEPA
+- Sanctions Screening
+- Verification of Payee
+- Swiss QR-bill
+- x402
+- Switzerland
 ---

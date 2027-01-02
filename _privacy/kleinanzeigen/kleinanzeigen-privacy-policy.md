@@ -132,6 +132,6 @@ tags:
 - Classifieds
 - Marketplace
 - Germany
-- FreeAds
+- Free Ads
 - Consumer
 ---

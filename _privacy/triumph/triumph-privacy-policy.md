@@ -92,7 +92,7 @@ synthetic: false
 tags:
 - Company
 - Gaming
-- Real-Money Gaming
+- Real Money Gaming
 - Tournaments
 - Mobile Games
 - SDK

@@ -90,4 +90,6 @@ tags:
 - Payments
 - Artificial Intelligence
 - Automation
+- Health Tech
+- Software-as-a-Service
 ---

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: craft-openapi-generated.yml
+  format: yaml
+  label: Craft API
+  slug: craft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/craft/openapi/_ae-authored/craft-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:
@@ -56,7 +63,7 @@ method: harvested
 model: claude-haiku-5-5
 name: craft
 provenance_date: '2026-11-09'
-provider_name: craft
+provider_name: Craft
 provider_slug: craft
 slug: craft-privacy-policy
 source_date: '2026-11-09'

@@ -77,7 +77,7 @@ summary_line: 12 quoted statements, read from EasyAR CRS API's own page on 2026-
 synthetic: false
 tags:
 - Augmented Reality
-- ar-sdk
+- AR Sdk
 - Cloud Recognition
 - Image Recognition
 - Spatial Computing

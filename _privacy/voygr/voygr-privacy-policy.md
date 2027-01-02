@@ -1,17 +1,23 @@
 ---
 api_specs:
-- filename: voygr-calls-api-openapi.yml
-  format: yaml
-  label: Voygr Calls API
-  slug: voygr-calls-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/voygr/openapi/voygr-calls-api-openapi.yml
 - filename: voygr-core-api-openapi.yml
   format: yaml
-  label: VOYGR Core API
+  label: VOYGR Places API
   slug: voygr-core-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/voygr/openapi/voygr-core-api-openapi.yml
+- filename: voygr-calls-api-openapi.yml
+  format: yaml
+  label: VOYGR PlaceCall API
+  slug: voygr-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/voygr/openapi/voygr-calls-api-openapi.yml
+- filename: voygr-sub-accounts-api-openapi.yml
+  format: yaml
+  label: VOYGR Sub-Accounts API
+  slug: voygr-sub-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/voygr/openapi/voygr-sub-accounts-api-openapi.yml
 claim_count: 20
 description: ''
 doc:
@@ -120,4 +126,6 @@ tags:
 - Outbound Calls
 - Business Validation
 - Y Combinator
+- Lead Generation
+- MCP
 ---

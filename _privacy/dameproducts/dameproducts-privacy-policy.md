@@ -85,7 +85,7 @@ summary_line: 19 quoted statements, read from Dameproducts's own page on 2026-11
 synthetic: false
 tags:
 - Company
-- SexTech
+- Sex Tech
 - Consumer Goods
 - E-Commerce
 - Wellness

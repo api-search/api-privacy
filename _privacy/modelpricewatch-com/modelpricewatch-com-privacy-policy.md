@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: modelpricewatch-com-openapi.yml
+  format: yaml
+  label: Model Price Watch API
+  slug: model-price-watch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modelpricewatch-com/openapi/modelpricewatch-com-openapi.yml
 claim_count: 22
 description: ''
 doc:
@@ -71,7 +78,7 @@ method: harvested
 model: claude-haiku-5-5
 name: modelpricewatch-com
 provenance_date: '2026-11-10'
-provider_name: modelpricewatch-com
+provider_name: Model Price Watch
 provider_slug: modelpricewatch-com
 slug: modelpricewatch-com-privacy-policy
 source_date: '2026-11-10'
@@ -98,4 +105,5 @@ tags:
 - LLM
 - Pricing
 - Data
+- Artificial Intelligence
 ---

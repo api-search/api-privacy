@@ -50,5 +50,5 @@ tags:
 - Dealership
 - Retail
 - Agentic Access
-- Llms.txt
+- llms.txt
 ---

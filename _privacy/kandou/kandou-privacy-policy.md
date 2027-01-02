@@ -92,7 +92,7 @@ tags:
 - Hardware
 - Chiplets
 - Interconnect
-- SerDes
+- Ser Des
 - AI Infrastructure
 - Deep Tech
 ---

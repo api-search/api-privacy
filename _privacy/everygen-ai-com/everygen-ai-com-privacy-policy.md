@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: everygen-ai-com-openapi-generated.yml
+  format: yaml
+  label: EveryGen Automation API
+  slug: everygen-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/everygen-ai-com/openapi/_ae-authored/everygen-ai-com-openapi-generated.yml
 claim_count: 15
 description: ''
 doc:

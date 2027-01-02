@@ -91,7 +91,7 @@ summary_line: 21 quoted statements, read from Ctristack's own page on 2026-11-09
 synthetic: false
 tags:
 - Company
-- PrivateLiquidity
+- Private Liquidity
 - Market Data
 - Investor
 - Trading Platform

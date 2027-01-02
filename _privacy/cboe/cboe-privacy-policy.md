@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: cboe-openapi-generated.yml
+  format: yaml
+  label: Cboe Global Markets API
+  slug: cboe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cboe/openapi/_ae-authored/cboe-openapi-generated.yml
 claim_count: 21
 description: ''
 doc:

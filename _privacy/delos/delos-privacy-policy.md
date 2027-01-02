@@ -163,16 +163,16 @@ stated_fields:
 summary_line: 22 quoted statements, read from Delos's own page on 2026-11-09.
 synthetic: false
 tags:
-- wellness-real-estate
+- Wellness Real Estate
 - Indoor Air Quality
-- indoor-environmental-quality
+- Indoor Environmental Quality
 - IoT
 - Smart Buildings
 - Building Automation
 - Air Purification
 - Environmental Sensors
 - Commercial Real Estate
-- healthy-buildings
+- Healthy Buildings
 - Hospitality
 - ESG
 ---

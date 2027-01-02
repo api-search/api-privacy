@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: osfi-openapi-generated.yml
+  format: yaml
+  label: OSFI API
+  slug: osfi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/osfi/openapi/_ae-authored/osfi-openapi-generated.yml
 claim_count: 2
 description: ''
 doc:

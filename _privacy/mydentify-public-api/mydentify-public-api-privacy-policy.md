@@ -116,13 +116,13 @@ summary_line: 14 quoted statements, read from Mydentify Public API's own page on
 synthetic: false
 tags:
 - Product Discovery
-- startup directories
+- Startup Directories
 - Leaderboards
 - Research
 - Software-as-a-Service
 - Developer Tools
 - Agent-Native
-- Llms.txt
+- llms.txt
 - Agent Skills
 - Directories
 ---

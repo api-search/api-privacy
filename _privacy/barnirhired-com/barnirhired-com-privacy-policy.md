@@ -74,7 +74,7 @@ synthetic: false
 tags:
 - Hiring
 - Artificial Intelligence
-- JobFit
-- TechnicalRoles
+- Job Fit
+- Technical Roles
 - Careers
 ---

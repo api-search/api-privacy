@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: aivideocheck-net-openapi-generated.yml
+- filename: aivideocheck-net-account-api-openapi.yml
   format: yaml
-  label: AI Video Check API
-  slug: aivideocheck-net-api
+  label: AI Video Check Account API
+  slug: aivideocheck-net-account-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/aivideocheck-net/openapi/_ae-authored/aivideocheck-net-openapi-generated.yml
+  url: https://artifacts.apis.io/aivideocheck-net/openapi/aivideocheck-net-account-api-openapi.yml
+- filename: aivideocheck-net-checks-api-openapi.yml
+  format: yaml
+  label: AI Video Check Checks API
+  slug: aivideocheck-net-checks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aivideocheck-net/openapi/aivideocheck-net-checks-api-openapi.yml
 claim_count: 28
 description: ''
 doc:

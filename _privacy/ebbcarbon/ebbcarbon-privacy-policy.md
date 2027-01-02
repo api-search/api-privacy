@@ -76,7 +76,7 @@ summary_line: 13 quoted statements, read from Ebbcarbon's own page on 2026-11-09
 synthetic: false
 tags:
 - Climate Tech
-- WaterSecurity
+- Water Security
 - Carbon Removal
 - Desalination
 - Cleantech

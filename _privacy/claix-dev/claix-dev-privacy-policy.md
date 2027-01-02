@@ -1,77 +1,29 @@
 ---
 api_specs:
-- filename: claix-dev-documento-a-json-api-openapi.yml
+- filename: claix-dev-agents-api-openapi.yml
   format: yaml
-  label: Claix Documento a JSON API
-  slug: claix-dev-documento-a-json-api
+  label: Claix Agents API
+  slug: claix-dev-agents-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-documento-a-json-api-openapi.yml
-- filename: claix-dev-espacios-de-conocimiento-api-openapi.yml
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-agents-api-openapi.yml
+- filename: claix-dev-guards-api-openapi.yml
   format: yaml
-  label: Claix Espacios de Conocimiento API
-  slug: claix-dev-espacios-de-conocimiento-api
+  label: Claix Guards API
+  slug: claix-dev-guards-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-espacios-de-conocimiento-api-openapi.yml
-- filename: claix-dev-excel-a-json-api-openapi.yml
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-guards-api-openapi.yml
+- filename: claix-dev-retrieve-api-openapi.yml
   format: yaml
-  label: Claix Excel a JSON API
-  slug: claix-dev-excel-a-json-api
+  label: Claix Retrieve API
+  slug: claix-dev-retrieve-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-excel-a-json-api-openapi.yml
-- filename: claix-dev-imagen-a-json-api-openapi.yml
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-retrieve-api-openapi.yml
+- filename: claix-dev-routes-api-openapi.yml
   format: yaml
-  label: Claix Imagen a JSON API
-  slug: claix-dev-imagen-a-json-api
+  label: Claix Routes API
+  slug: claix-dev-routes-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-imagen-a-json-api-openapi.yml
-- filename: claix-dev-json-a-excel-api-openapi.yml
-  format: yaml
-  label: Claix JSON a Excel API
-  slug: claix-dev-json-a-excel-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-json-a-excel-api-openapi.yml
-- filename: claix-dev-modo-agente-api-openapi.yml
-  format: yaml
-  label: Claix Modo Agente API
-  slug: claix-dev-modo-agente-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-modo-agente-api-openapi.yml
-- filename: claix-dev-pdf-a-json-api-openapi.yml
-  format: yaml
-  label: Claix PDF a JSON API
-  slug: claix-dev-pdf-a-json-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-pdf-a-json-api-openapi.yml
-- filename: claix-dev-schemas-api-openapi.yml
-  format: yaml
-  label: Claix Schemas API
-  slug: claix-dev-schemas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-schemas-api-openapi.yml
-- filename: claix-dev-texto-a-json-api-openapi.yml
-  format: yaml
-  label: Claix Texto a JSON API
-  slug: claix-dev-texto-a-json-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-texto-a-json-api-openapi.yml
-- filename: claix-dev-ventana-de-contexto-api-openapi.yml
-  format: yaml
-  label: Claix Ventana de Contexto API
-  slug: claix-dev-ventana-de-contexto-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-ventana-de-contexto-api-openapi.yml
-- filename: claix-dev-audio-a-json-api-openapi.yml
-  format: yaml
-  label: Claix Audio a JSON API
-  slug: claix-dev-audio-a-json-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-audio-a-json-api-openapi.yml
-- filename: claix-dev-markdown-api-openapi.yml
-  format: yaml
-  label: Claix Markdown API
-  slug: claix-dev-markdown-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-markdown-api-openapi.yml
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-routes-api-openapi.yml
 claim_count: 45
 description: ''
 doc:
@@ -232,16 +184,15 @@ stated_fields:
 summary_line: 45 quoted statements, read from Claix's own page on 2026-11-09.
 synthetic: false
 tags:
-- Document Processing
-- Data Extraction
-- Document Intelligence
-- PDF
-- Excel
-- OCR
-- Structured Data
+- SQL
+- Database Security
 - AI Agents
+- Guardrails
+- Rollback
+- Data Retrieval
 - MCP
 - A2A
+- Open Source
 - Spain
 - Company
 ---

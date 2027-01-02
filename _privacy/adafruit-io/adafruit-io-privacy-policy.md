@@ -174,7 +174,7 @@ tags:
 - MQTT
 - Maker
 - Hobbyist
-- CircuitPython
+- Circuit Python
 - Arduino
 - ESP32
 - Feather

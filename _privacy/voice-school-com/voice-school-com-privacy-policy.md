@@ -69,5 +69,5 @@ tags:
 - Education
 - Music
 - E-Learning
-- VocalCoaching
+- Vocal Coaching
 ---

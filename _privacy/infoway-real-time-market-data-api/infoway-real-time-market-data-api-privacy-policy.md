@@ -100,11 +100,11 @@ stated_fields:
 summary_line: 13 quoted statements, read from Infoway Real-time Market Data API's own page on 2026-11-09.
 synthetic: false
 tags:
-- stock-api
-- forex-api
-- crypto-api
-- commodities-api
-- futures-api
+- Stock API
+- Forex API
+- Crypto API
+- Commodities API
+- Futures API
 - Market Data
 - Real-Time Data
 - WebSocket

@@ -81,6 +81,6 @@ synthetic: false
 tags:
 - Access Control
 - IoT
-- smart-locks
+- Smart Locks
 - Property Management
 ---

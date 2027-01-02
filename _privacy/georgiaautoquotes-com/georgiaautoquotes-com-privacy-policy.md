@@ -156,7 +156,7 @@ synthetic: false
 tags:
 - Company
 - Insurance
-- AutoQuotes
+- Auto Quotes
 - Georgia
 - AI Integration
 ---

@@ -174,7 +174,7 @@ tags:
 - Shipping
 - Logistics
 - Parcel Shipping
-- shipping-rates
+- Shipping Rates
 - Shipping Labels
 - E-Commerce
 - Agents

@@ -68,7 +68,7 @@ summary_line: 11 quoted statements, read from CertifiKit's own page on 2026-11-0
 synthetic: false
 tags:
 - COI tracking
-- Contractor tools
+- Contractor Tools
 - Property Management
 - Compliance Software
 ---

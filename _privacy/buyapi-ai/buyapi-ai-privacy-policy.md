@@ -75,6 +75,6 @@ synthetic: false
 tags:
 - Developer Tools
 - MCP
-- VendorIntelligence
+- Vendor Intelligence
 - Platform
 ---

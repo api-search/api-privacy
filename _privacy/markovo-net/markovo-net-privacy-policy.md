@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: markovo-net-openapi.yml
-  format: yaml
-  label: Markovo Conversion API
-  slug: markovo-conversion-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/markovo-net/openapi/markovo-net-openapi.yml
 claim_count: 18
 description: ''
 doc:

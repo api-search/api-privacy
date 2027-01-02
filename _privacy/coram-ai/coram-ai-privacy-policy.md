@@ -60,6 +60,30 @@ api_specs:
   slug: coram-ai-permissions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-permissions-api-openapi.yml
+- filename: coram-ai-archives-api-openapi.yml
+  format: yaml
+  label: Coram Ai Archives API
+  slug: coram-ai-archives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-archives-api-openapi.yml
+- filename: coram-ai-downloads-api-openapi.yml
+  format: yaml
+  label: Coram Ai Downloads API
+  slug: coram-ai-downloads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-downloads-api-openapi.yml
+- filename: coram-ai-face-profiles-api-openapi.yml
+  format: yaml
+  label: Coram Ai Face Profiles API
+  slug: coram-ai-face-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-face-profiles-api-openapi.yml
+- filename: coram-ai-webhooks-api-openapi.yml
+  format: yaml
+  label: Coram Ai Webhooks API
+  slug: coram-ai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-webhooks-api-openapi.yml
 claim_count: 23
 description: ''
 doc:
@@ -131,7 +155,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Coram Ai
 provenance_date: '2026-11-09'
-provider_name: Coram Ai
+provider_name: Coram AI
 provider_slug: coram-ai
 slug: coram-ai-privacy-policy
 source_date: '2026-11-09'

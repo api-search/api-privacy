@@ -167,7 +167,7 @@ tags:
 - Time-series forecasting
 - Procurement
 - Supply Chain Risk
-- Trading analytics
+- Trading Analytics
 - AI decision support
 - MCP
 - Agent-Native

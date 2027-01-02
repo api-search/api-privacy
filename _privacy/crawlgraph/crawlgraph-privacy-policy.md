@@ -122,11 +122,11 @@ summary_line: 19 quoted statements, read from CrawlGraph's own page on 2026-11-0
 synthetic: false
 tags:
 - SEO
-- backlink-intelligence
+- Backlink Intelligence
 - MarTech
 - Competitive Intelligence
 - Web Data
-- Common-Crawl
+- Common Crawl
 - Link Building
 - Developer Tools
 - MCP

@@ -67,7 +67,7 @@ synthetic: false
 tags:
 - Company
 - Satellite
-- SpaceTech
+- Space Tech
 - LEO
 - Navigation
 ---

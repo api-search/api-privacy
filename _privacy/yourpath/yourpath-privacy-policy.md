@@ -73,5 +73,5 @@ tags:
 - Health
 - Mental Health
 - Telehealth
-- SubstanceUse
+- Substance Use
 ---

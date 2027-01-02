@@ -99,7 +99,7 @@ summary_line: 15 quoted statements, read from astro-agent-dev's own page on 2026
 synthetic: false
 tags:
 - Company
-- AstroFinance
+- Astro Finance
 - Astrology
 - Market Data
 ---

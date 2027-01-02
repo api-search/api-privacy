@@ -1,23 +1,23 @@
 ---
 api_specs:
-- filename: alphayou-net-alphayou-api-openapi.yml
-  format: yaml
-  label: alphayou-net Alpha You API
-  slug: alphayou-net-alphayou-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alphayou-net/openapi/alphayou-net-alphayou-api-openapi.yml
 - filename: alphayou-net-products-api-openapi.yml
   format: yaml
-  label: alphayou-net Products API
+  label: AlphaYou Products API
   slug: alphayou-net-products-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphayou-net/openapi/alphayou-net-products-api-openapi.yml
 - filename: alphayou-net-traders-api-openapi.yml
   format: yaml
-  label: alphayou-net Traders API
+  label: AlphaYou Traders API
   slug: alphayou-net-traders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphayou-net/openapi/alphayou-net-traders-api-openapi.yml
+- filename: alphayou-net-alphayou-api-openapi.yml
+  format: yaml
+  label: AlphaYou Alpha You API
+  slug: alphayou-net-alphayou-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphayou-net/openapi/alphayou-net-alphayou-api-openapi.yml
 claim_count: 14
 description: ''
 doc:
@@ -73,7 +73,7 @@ method: harvested
 model: claude-haiku-5-5
 name: alphayou-net
 provenance_date: '2026-11-09'
-provider_name: alphayou-net
+provider_name: AlphaYou
 provider_slug: alphayou-net
 slug: alphayou-net-privacy-policy
 source_date: '2026-11-09'
@@ -97,7 +97,9 @@ synthetic: false
 tags:
 - Finance
 - Stock Research
-- TradingTools
+- Trading Tools
 - Market Analytics
 - Alerts
+- SEC Filings
+- MCP
 ---

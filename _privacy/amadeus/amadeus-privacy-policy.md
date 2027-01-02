@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: amadeus-air-traffic-api-openapi.yml
-  format: yaml
-  label: Amadeus Air Traffic API
-  slug: amadeus-air-traffic-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-air-traffic-api-openapi.yml
 - filename: amadeus-airlines-api-openapi.yml
   format: yaml
   label: Amadeus Airlines API
@@ -24,12 +18,6 @@ api_specs:
   slug: amadeus-availibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-availibility-api-openapi.yml
-- filename: amadeus-booking-api-openapi.yml
-  format: yaml
-  label: Amadeus Booking API
-  slug: amadeus-booking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-booking-api-openapi.yml
 - filename: amadeus-category-rated-areas-api-openapi.yml
   format: yaml
   label: Amadeus Category Rated Areas API
@@ -108,12 +96,6 @@ api_specs:
   slug: amadeus-hotels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-hotels-api-openapi.yml
-- filename: amadeus-location-api-openapi.yml
-  format: yaml
-  label: Amadeus Location API
-  slug: amadeus-location-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-location-api-openapi.yml
 - filename: amadeus-oauth2-access-token-api-openapi.yml
   format: yaml
   label: Amadeus OAuth2 Access Token API
@@ -132,24 +114,6 @@ api_specs:
   slug: amadeus-recommended-locations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-recommended-locations-api-openapi.yml
-- filename: amadeus-retrieve-api-openapi.yml
-  format: yaml
-  label: Amadeus Retrieve API
-  slug: amadeus-retrieve-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-retrieve-api-openapi.yml
-- filename: amadeus-search-api-openapi.yml
-  format: yaml
-  label: Amadeus Search API
-  slug: amadeus-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-search-api-openapi.yml
-- filename: amadeus-shopping-api-openapi.yml
-  format: yaml
-  label: Amadeus Shopping API
-  slug: amadeus-shopping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-shopping-api-openapi.yml
 - filename: amadeus-trip-purpose-prediction-api-openapi.yml
   format: yaml
   label: Amadeus Trip Purpose Prediction API
@@ -168,6 +132,42 @@ api_specs:
   slug: amadeus-hotel-media-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-hotel-media-api-openapi.yml
+- filename: amadeus-air-traffic-api-openapi.yml
+  format: yaml
+  label: Amadeus Air Traffic API
+  slug: amadeus-air-traffic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-air-traffic-api-openapi.yml
+- filename: amadeus-booking-api-openapi.yml
+  format: yaml
+  label: Amadeus Booking API
+  slug: amadeus-booking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-booking-api-openapi.yml
+- filename: amadeus-location-api-openapi.yml
+  format: yaml
+  label: Amadeus Location API
+  slug: amadeus-location-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-location-api-openapi.yml
+- filename: amadeus-retrieve-api-openapi.yml
+  format: yaml
+  label: Amadeus Retrieve API
+  slug: amadeus-retrieve-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-retrieve-api-openapi.yml
+- filename: amadeus-search-api-openapi.yml
+  format: yaml
+  label: Amadeus Search API
+  slug: amadeus-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-search-api-openapi.yml
+- filename: amadeus-shopping-api-openapi.yml
+  format: yaml
+  label: Amadeus Shopping API
+  slug: amadeus-shopping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-shopping-api-openapi.yml
 claim_count: 13
 description: ''
 doc:

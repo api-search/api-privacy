@@ -95,5 +95,5 @@ tags:
 - Artificial Intelligence
 - Digital Transformation
 - Automation
-- AutomotiveTesting
+- Automotive Testing
 ---

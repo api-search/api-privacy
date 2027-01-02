@@ -178,4 +178,10 @@ tags:
 - Flight Tracking
 - Flight Status
 - Real-Time Data
+- Cities
+- Data
+- Geography
+- Location
+- Reference Data
+- Travel
 ---

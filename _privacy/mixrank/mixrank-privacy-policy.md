@@ -54,12 +54,6 @@ api_specs:
   slug: mixrank-ios-sdks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixrank/openapi/mixrank-ios-sdks-api-openapi.yml
-- filename: mixrank-people-api-openapi.yml
-  format: yaml
-  label: MixRank People API
-  slug: mixrank-people-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixrank/openapi/mixrank-people-api-openapi.yml
 - filename: mixrank-play-store-apps-api-openapi.yml
   format: yaml
   label: MixRank Play Store Apps API

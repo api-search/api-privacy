@@ -146,7 +146,7 @@ tags:
 - Index Data
 - Market Data
 - Capital Markets
-- investment-strategies
+- Investment Strategies
 - Asset Management
 - ETFs
 - Structured Products

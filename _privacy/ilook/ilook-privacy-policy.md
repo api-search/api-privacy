@@ -72,6 +72,6 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- FaceAnalysis
+- Face Analysis
 - Image Processing
 ---

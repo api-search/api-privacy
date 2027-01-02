@@ -117,14 +117,14 @@ stated_fields:
 summary_line: 1 quoted statement, read from Elemental Machines's own page on 2026-11-09.
 synthetic: false
 tags:
-- lab-operations
-- laboratory-monitoring
+- Lab Operations
+- Laboratory Monitoring
 - IoT
 - Sensors
 - Life Sciences
 - Cold Chain
 - Environmental Monitoring
-- equipment-utilization
+- Equipment Utilization
 - Asset Management
 - Alerting
 - Compliance

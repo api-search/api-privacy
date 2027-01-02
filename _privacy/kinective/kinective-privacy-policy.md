@@ -72,5 +72,5 @@ tags:
 - Company
 - Banking
 - Fintech
-- IntelligentBanking
+- Intelligent Banking
 ---

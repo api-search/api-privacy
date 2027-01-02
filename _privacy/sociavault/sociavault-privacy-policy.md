@@ -74,7 +74,7 @@ stated_fields:
 summary_line: 15 quoted statements, read from Ziddec's own page on 2026-11-10.
 synthetic: false
 tags:
-- social-media-data
+- Social Media Data
 - Web Scraping
 - Analytics
 ---

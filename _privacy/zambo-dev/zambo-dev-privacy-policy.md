@@ -1,17 +1,5 @@
 ---
 api_specs:
-- filename: zambo-dev-capabilities-api-openapi.yml
-  format: yaml
-  label: zambo-dev Capabilities API
-  slug: zambo-dev-capabilities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
-- filename: zambo-dev-day-pass-api-openapi.yml
-  format: yaml
-  label: zambo-dev Day Pass API
-  slug: zambo-dev-day-pass-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 - filename: zambo-dev-discovery-api-openapi.yml
   format: yaml
   label: zambo-dev Discovery API
@@ -66,6 +54,18 @@ api_specs:
   slug: zambo-dev-zambro-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-zambro-api-openapi.yml
+- filename: zambo-dev-capabilities-api-openapi.yml
+  format: yaml
+  label: Zambo Capabilities API
+  slug: zambo-dev-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
+- filename: zambo-dev-day-pass-api-openapi.yml
+  format: yaml
+  label: Zambo Day Pass API
+  slug: zambo-dev-day-pass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 claim_count: 22
 description: ''
 doc:
@@ -137,7 +137,7 @@ method: harvested
 model: claude-haiku-5-5
 name: zambo-dev
 provenance_date: '2026-11-10'
-provider_name: zambo-dev
+provider_name: Zambo
 provider_slug: zambo-dev
 slug: zambo-dev-privacy-policy
 source_date: '2026-11-10'

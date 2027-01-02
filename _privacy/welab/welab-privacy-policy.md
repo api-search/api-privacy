@@ -87,12 +87,12 @@ synthetic: false
 tags:
 - Fintech
 - Digital Banking
-- virtual-bank
+- Virtual Bank
 - Open Banking
 - Hong Kong
 - Indonesia
 - Consumer Lending
 - Payments
-- hkma-open-api
+- Hkma Open API
 - Financial Services
 ---

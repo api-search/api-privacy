@@ -92,6 +92,6 @@ tags:
 - Company
 - Webcam
 - Construction
-- visual-data
+- Visual Data
 - Artificial Intelligence
 ---

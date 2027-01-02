@@ -220,7 +220,7 @@ synthetic: false
 tags:
 - Payments
 - Fintech
-- PayNow
+- Pay Now
 - Southeast Asia
 - Small Business
 ---

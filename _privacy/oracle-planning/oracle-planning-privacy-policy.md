@@ -1,11 +1,143 @@
 ---
 api_specs:
-- filename: openapi.json
-  format: json
-  label: Oracle Planning REST API
-  slug: oracle-planning-rest-api
+- filename: oracle-planning-applications-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Applications API
+  slug: oracle-planning-applications-api
   spec_type: OpenAPI
-  url: https://docs.oracle.com/en/cloud/saas/planning-budgeting-cloud/rest/openapi.json
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-applications-api-openapi.yml
+- filename: oracle-planning-applications-connections-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Applications/Connections API
+  slug: oracle-planning-applications-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-applications-connections-api-openapi.yml
+- filename: oracle-planning-applications-dimensions-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Applications/Dimensions API
+  slug: oracle-planning-applications-dimensions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-applications-dimensions-api-openapi.yml
+- filename: oracle-planning-applications-dimensions-mappings-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Applications/Dimensions/Mappings API
+  slug: oracle-planning-applications-dimensions-mappings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-applications-dimensions-mappings-api-openapi.yml
+- filename: oracle-planning-artifacts-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Artifacts API
+  slug: oracle-planning-artifacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-artifacts-api-openapi.yml
+- filename: oracle-planning-audit-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Audit API
+  slug: oracle-planning-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-audit-api-openapi.yml
+- filename: oracle-planning-books-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Books API
+  slug: oracle-planning-books-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-books-api-openapi.yml
+- filename: oracle-planning-bursting-definitions-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Bursting Definitions API
+  slug: oracle-planning-bursting-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-bursting-definitions-api-openapi.yml
+- filename: oracle-planning-extracts-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Extracts API
+  slug: oracle-planning-extracts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-extracts-api-openapi.yml
+- filename: oracle-planning-global-connections-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Global Connections API
+  slug: oracle-planning-global-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-global-connections-api-openapi.yml
+- filename: oracle-planning-oic-integrations-api-openapi.yml
+  format: yaml
+  label: Oracle Planning OIC Integrations API
+  slug: oracle-planning-oic-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-oic-integrations-api-openapi.yml
+- filename: oracle-planning-policies-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Policies API
+  slug: oracle-planning-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-policies-api-openapi.yml
+- filename: oracle-planning-report-packages-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Report Packages API
+  slug: oracle-planning-report-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-report-packages-api-openapi.yml
+- filename: oracle-planning-report-snapshots-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Report Snapshots API
+  slug: oracle-planning-report-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-report-snapshots-api-openapi.yml
+- filename: oracle-planning-reports-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Reports API
+  slug: oracle-planning-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-reports-api-openapi.yml
+- filename: oracle-planning-requests-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Requests API
+  slug: oracle-planning-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-requests-api-openapi.yml
+- filename: oracle-planning-system-settings-api-openapi.yml
+  format: yaml
+  label: Oracle Planning System Settings API
+  slug: oracle-planning-system-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-system-settings-api-openapi.yml
+- filename: oracle-planning-templates-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Templates API
+  slug: oracle-planning-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-templates-api-openapi.yml
+- filename: oracle-planning-views-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Views API
+  slug: oracle-planning-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-views-api-openapi.yml
+- filename: oracle-planning-views-viewpoints-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Views/Viewpoints API
+  slug: oracle-planning-views-viewpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-views-viewpoints-api-openapi.yml
+- filename: oracle-planning-views-viewpoints-nodes-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Views/Viewpoints/Nodes API
+  slug: oracle-planning-views-viewpoints-nodes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-views-viewpoints-nodes-api-openapi.yml
+- filename: oracle-planning-files-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Files API
+  slug: oracle-planning-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-files-api-openapi.yml
+- filename: oracle-planning-jobs-api-openapi.yml
+  format: yaml
+  label: Oracle Planning Jobs API
+  slug: oracle-planning-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-planning/openapi/oracle-planning-jobs-api-openapi.yml
 claim_count: 3
 description: ''
 doc:

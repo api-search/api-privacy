@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: passtru-openapi-generated.yml
+- filename: passtru-openapi.yml
   format: yaml
-  label: Passtru API
-  slug: passtru-api
+  label: Passtru Public Developer API
+  slug: passtru-public-developer-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/passtru/openapi/_ae-authored/passtru-openapi-generated.yml
+  url: https://artifacts.apis.io/passtru/openapi/passtru-openapi.yml
 claim_count: 36
 description: ''
 doc:

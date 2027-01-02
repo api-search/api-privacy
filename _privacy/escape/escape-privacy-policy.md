@@ -276,4 +276,6 @@ synthetic: false
 tags:
 - Platform
 - Security
+- DAST
+- Automation
 ---

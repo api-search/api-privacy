@@ -151,5 +151,5 @@ tags:
 - Tourism
 - Open Data
 - MCP
-- Llms.txt
+- llms.txt
 ---

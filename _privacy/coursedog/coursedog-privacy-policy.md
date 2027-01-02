@@ -96,6 +96,6 @@ tags:
 - Company
 - Education
 - Software-as-a-Service
-- AcademicOperations
+- Academic Operations
 - Scheduling
 ---

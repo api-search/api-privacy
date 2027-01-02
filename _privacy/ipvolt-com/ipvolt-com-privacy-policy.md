@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: ipvolt-com-openapi-generated.yml
+- filename: ipvolt-com-beta-api-openapi.yml
   format: yaml
-  label: ipvolt-com API
-  slug: ipvolt-com-api
+  label: ipvolt Beta API
+  slug: ipvolt-com-beta-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/ipvolt-com/openapi/_ae-authored/ipvolt-com-openapi-generated.yml
+  url: https://artifacts.apis.io/ipvolt-com/openapi/ipvolt-com-beta-api-openapi.yml
 claim_count: 25
 description: ''
 doc:
@@ -89,7 +89,7 @@ method: harvested
 model: claude-haiku-5-5
 name: ipvolt-com
 provenance_date: '2026-11-09'
-provider_name: ipvolt-com
+provider_name: ipvolt
 provider_slug: ipvolt-com
 slug: ipvolt-com-privacy-policy
 source_date: '2026-11-09'

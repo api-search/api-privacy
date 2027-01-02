@@ -204,7 +204,7 @@ summary_line: 30 quoted statements, read from cQnce's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - Authorization
 - AI Agents

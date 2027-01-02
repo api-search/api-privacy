@@ -188,7 +188,7 @@ tags:
 - Hospitality
 - Distribution
 - Channel Manager
-- OpenTravel
+- Open Travel
 - Southeast Asia
 - Indonesia
 - Hotels

@@ -30,6 +30,30 @@ api_specs:
   slug: trueproxies-services-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/trueproxies/openapi/trueproxies-services-api-openapi.yml
+- filename: trueproxies-locations-api-openapi.yml
+  format: yaml
+  label: TrueProxies Locations API
+  slug: trueproxies-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trueproxies/openapi/trueproxies-locations-api-openapi.yml
+- filename: trueproxies-reseller-api-openapi.yml
+  format: yaml
+  label: TrueProxies Reseller API
+  slug: trueproxies-reseller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trueproxies/openapi/trueproxies-reseller-api-openapi.yml
+- filename: trueproxies-saved-card-api-openapi.yml
+  format: yaml
+  label: TrueProxies Saved Card API
+  slug: trueproxies-saved-card-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trueproxies/openapi/trueproxies-saved-card-api-openapi.yml
+- filename: trueproxies-wallet-api-openapi.yml
+  format: yaml
+  label: TrueProxies Wallet API
+  slug: trueproxies-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trueproxies/openapi/trueproxies-wallet-api-openapi.yml
 claim_count: 29
 description: ''
 doc:
@@ -147,7 +171,8 @@ synthetic: false
 tags:
 - Proxies
 - Residential Proxies
-- Datacenter Proxies
+- ISP Proxies
+- Mobile Proxies
 - Web Scraping
 - Networking
 - IPv6

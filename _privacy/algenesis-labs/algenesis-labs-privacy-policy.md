@@ -91,7 +91,7 @@ synthetic: false
 tags:
 - Company
 - Materials Science
-- BiodegradablePolymers
+- Biodegradable Polymers
 - Green Chemistry
 - Sustainability
 ---

@@ -95,7 +95,7 @@ summary_line: 21 quoted statements, read from Athletesperformance's own page on 
 synthetic: false
 tags:
 - Company
-- HumanPerformance
+- Human Performance
 - Coaching
 - Wellness
 - Sports

@@ -92,7 +92,7 @@ stated_fields:
 summary_line: 3 quoted statements, read from ogstamp-com's own page on 2026-11-10.
 synthetic: false
 tags:
-- OpenGraph
+- Open Graph
 - Image Generation
 - Pay-as-you-go
 - Social Media

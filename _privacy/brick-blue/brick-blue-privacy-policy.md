@@ -138,12 +138,6 @@ api_specs:
   slug: brick-blue-welcome-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/brick-blue/openapi/brick-blue-welcome-api-openapi.yml
-- filename: brick-blue-account-api-openapi.yml
-  format: yaml
-  label: brick.blue Account API
-  slug: brick-blue-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/brick-blue/openapi/brick-blue-account-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

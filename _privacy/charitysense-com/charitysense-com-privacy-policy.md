@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: charitysense-com-assistant-api-openapi.yml
-  format: yaml
-  label: CharitySense Assistant API
-  slug: charitysense-com-assistant-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/charitysense-com/openapi/charitysense-com-assistant-api-openapi.yml
 - filename: charitysense-com-dataset-api-openapi.yml
   format: yaml
   label: CharitySense Dataset API
@@ -30,6 +24,12 @@ api_specs:
   slug: charitysense-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/charitysense-com/openapi/charitysense-com-usage-api-openapi.yml
+- filename: charitysense-com-assistant-api-openapi.yml
+  format: yaml
+  label: CharitySense Assistant API
+  slug: charitysense-com-assistant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/charitysense-com/openapi/charitysense-com-assistant-api-openapi.yml
 claim_count: 12
 description: ''
 doc:

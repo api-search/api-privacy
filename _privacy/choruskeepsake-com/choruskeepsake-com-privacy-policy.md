@@ -94,7 +94,7 @@ tags:
 - Company
 - Memories
 - Gifts
-- PhotoBook
+- Photo Book
 - Voice
 - Video
 ---

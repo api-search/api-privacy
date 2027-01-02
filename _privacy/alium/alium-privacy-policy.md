@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: alium-openapi-generated.yml
-  format: yaml
-  label: Alium API
-  slug: alium-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alium/openapi/_ae-authored/alium-openapi-generated.yml
 - filename: alium-alium-api-api-openapi.yml
   format: yaml
   label: Alium Alium API
@@ -112,7 +106,7 @@ stated_fields:
 summary_line: 20 quoted statements, read from Alium's own page on 2026-11-09.
 synthetic: false
 tags:
-- Vendor research
+- Vendor Research
 - Marketing Intelligence
 - E-Commerce
 - Enterprise tech

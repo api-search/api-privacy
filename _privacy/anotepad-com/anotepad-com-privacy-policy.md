@@ -72,7 +72,7 @@ stated_fields:
 summary_line: 12 quoted statements, read from Anotepad's own page on 2026-11-09.
 synthetic: false
 tags:
-- OnlineNotepad
+- Online Notepad
 - Note Taking
 - Productivity
 - Text Editor

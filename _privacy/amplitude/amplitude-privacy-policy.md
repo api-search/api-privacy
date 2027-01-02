@@ -180,6 +180,12 @@ api_specs:
   slug: amplitude-flags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amplitude/openapi/amplitude-flags-api-openapi.yml
+- filename: amplitude-events-api-openapi.yml
+  format: yaml
+  label: Amplitude Events API
+  slug: amplitude-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amplitude/openapi/amplitude-events-api-openapi.yml
 claim_count: 19
 description: ''
 doc:
@@ -277,4 +283,6 @@ tags:
 - Feature Flags
 - Product Analytics
 - User Behavior
+- Technology
+- Data
 ---

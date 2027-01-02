@@ -66,12 +66,6 @@ api_specs:
   slug: shapelessai-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-profile-api-openapi.yml
-- filename: shapelessai-shapelessai-api-api-openapi.yml
-  format: yaml
-  label: ShapelessAI ShapelessAI API
-  slug: shapelessai-shapelessai-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-shapelessai-api-api-openapi.yml
 - filename: shapelessai-strategies-api-openapi.yml
   format: yaml
   label: ShapelessAI Strategies API
@@ -162,12 +156,6 @@ api_specs:
   slug: shapelessai-identities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identities-api-openapi.yml
-- filename: shapelessai-identity-api-openapi.yml
-  format: yaml
-  label: ShapelessAI Identity API
-  slug: shapelessai-identity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identity-api-openapi.yml
 - filename: shapelessai-images-api-openapi.yml
   format: yaml
   label: ShapelessAI Images API
@@ -234,6 +222,24 @@ api_specs:
   slug: shapelessai-trends-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-trends-api-openapi.yml
+- filename: shapelessai-signatures-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Signatures API
+  slug: shapelessai-signatures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-signatures-api-openapi.yml
+- filename: shapelessai-tags-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Tags API
+  slug: shapelessai-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-tags-api-openapi.yml
+- filename: shapelessai-webhooks-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Webhooks API
+  slug: shapelessai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-webhooks-api-openapi.yml
 claim_count: 17
 description: ''
 doc:

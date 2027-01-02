@@ -96,4 +96,6 @@ tags:
 - Chemicals
 - Clean Energy
 - Manufacturing
+- Power-to-X
+- Energy
 ---

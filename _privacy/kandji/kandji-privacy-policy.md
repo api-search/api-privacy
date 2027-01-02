@@ -192,7 +192,7 @@ tags:
 - Company
 - Device Management
 - Mobile Device Management
-- apple-management
+- Apple Management
 - Endpoint Security
 - Endpoint Detection and Response
 - Vulnerability Management

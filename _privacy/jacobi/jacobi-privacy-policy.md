@@ -102,7 +102,7 @@ tags:
 - Wealth Management
 - Fintech
 - Risk Analytics
-- model-portfolios
+- Model Portfolios
 - ocio
 - Financial Services
 - Software-as-a-Service

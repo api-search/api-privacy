@@ -98,7 +98,7 @@ summary_line: 22 quoted statements, read from Lomnido's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- ServiceHub
+- Service Hub
 - ITSM
 - Provider Management
 - Collaboration

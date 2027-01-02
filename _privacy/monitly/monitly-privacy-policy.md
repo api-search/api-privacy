@@ -1,23 +1,11 @@
 ---
 api_specs:
-- filename: monitly-charts-api-openapi.yml
+- filename: monitly-openapi.yml
   format: yaml
-  label: Monitly Charts API
-  slug: monitly-charts-api
+  label: Monitly API
+  slug: monitly-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-charts-api-openapi.yml
-- filename: monitly-datasets-api-openapi.yml
-  format: yaml
-  label: Monitly Datasets API
-  slug: monitly-datasets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-datasets-api-openapi.yml
-- filename: monitly-mcp-api-openapi.yml
-  format: yaml
-  label: Monitly MCP API
-  slug: monitly-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-mcp-api-openapi.yml
+  url: https://artifacts.apis.io/monitly/openapi/monitly-openapi.yml
 claim_count: 24
 description: ''
 doc:
@@ -121,4 +109,6 @@ tags:
 - Data
 - Statistics
 - Dashboards
+- Data Platform
+- Market Research
 ---

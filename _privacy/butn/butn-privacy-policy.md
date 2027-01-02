@@ -1,4 +1,89 @@
 ---
+api_specs:
+- filename: butn-authentication-api-openapi.yml
+  format: yaml
+  label: Butn Authentication API
+  slug: butn-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-authentication-api-openapi.yml
+- filename: butn-bank-feed-api-openapi.yml
+  format: yaml
+  label: Butn Bank Feed API
+  slug: butn-bank-feed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-bank-feed-api-openapi.yml
+- filename: butn-debtor-history-summary-api-openapi.yml
+  format: yaml
+  label: Butn Debtor History Summary API
+  slug: butn-debtor-history-summary-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-debtor-history-summary-api-openapi.yml
+- filename: butn-end-user-status-callback-webhook-api-openapi.yml
+  format: yaml
+  label: Butn End User Status - Callback/Webhook API
+  slug: butn-end-user-status-callback-webhook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-end-user-status-callback-webhook-api-openapi.yml
+- filename: butn-end-user-status-get-api-openapi.yml
+  format: yaml
+  label: Butn End User Status (GET) API
+  slug: butn-end-user-status-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-end-user-status-get-api-openapi.yml
+- filename: butn-end-user-status-post-api-openapi.yml
+  format: yaml
+  label: Butn End User Status (POST) API
+  slug: butn-end-user-status-post-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-end-user-status-post-api-openapi.yml
+- filename: butn-payment-schedule-api-openapi.yml
+  format: yaml
+  label: Butn Payment Schedule API
+  slug: butn-payment-schedule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-payment-schedule-api-openapi.yml
+- filename: butn-register-and-transact-api-openapi.yml
+  format: yaml
+  label: Butn Register and Transact API
+  slug: butn-register-and-transact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-register-and-transact-api-openapi.yml
+- filename: butn-register-api-openapi.yml
+  format: yaml
+  label: Butn Register API
+  slug: butn-register-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-register-api-openapi.yml
+- filename: butn-transaction-api-openapi.yml
+  format: yaml
+  label: Butn Transaction API
+  slug: butn-transaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-transaction-api-openapi.yml
+- filename: butn-transaction-reconciled-api-openapi.yml
+  format: yaml
+  label: Butn Transaction Reconciled API
+  slug: butn-transaction-reconciled-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-transaction-reconciled-api-openapi.yml
+- filename: butn-transaction-status-api-openapi.yml
+  format: yaml
+  label: Butn Transaction Status API
+  slug: butn-transaction-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-transaction-status-api-openapi.yml
+- filename: butn-transaction-status-callback-webhook-api-openapi.yml
+  format: yaml
+  label: Butn Transaction Status - Callback/Webhook API
+  slug: butn-transaction-status-callback-webhook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-transaction-status-callback-webhook-api-openapi.yml
+- filename: butn-user-inactive-api-openapi.yml
+  format: yaml
+  label: Butn User Inactive API
+  slug: butn-user-inactive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/butn/openapi/butn-user-inactive-api-openapi.yml
 claim_count: 27
 description: ''
 doc:

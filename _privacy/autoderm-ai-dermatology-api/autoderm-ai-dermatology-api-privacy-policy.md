@@ -114,22 +114,22 @@ stated_fields:
 summary_line: 19 quoted statements, read from Autoderm – AI Dermatology API's own page on 2026-11-09.
 synthetic: false
 tags:
-- dermatology-api
-- ai-dermatology
+- Dermatology API
+- AI Dermatology
 - Medical Imaging
 - Telehealth
-- skin-analysis
+- Skin Analysis
 - REST API
 - OpenAPI
-- Llms.txt
-- ce-marked
+- llms.txt
+- CE Marked
 - White Label
 - Healthcare
 - Medical AI
 - Computer Vision
 - Medical Devices
 - ICD-10
-- image-classification
+- Image Classification
 - Clinical Decision Support
 - triage
 ---

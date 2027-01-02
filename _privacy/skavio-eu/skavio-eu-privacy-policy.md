@@ -204,7 +204,7 @@ stated_fields:
 summary_line: 24 quoted statements, read from skavio-eu's own page on 2026-11-10.
 synthetic: false
 tags:
-- BusinessTools
+- Business Tools
 - Document Processing
 - Invoice Automation
 - Audio Transcription

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: ashr-openapi-generated.yml
+  format: yaml
+  label: Ashr API
+  slug: ashr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ashr/openapi/_ae-authored/ashr-openapi-generated.yml
 claim_count: 14
 description: ''
 doc:

@@ -111,7 +111,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- KnowledgeNetwork
+- Knowledge-Network
 - Open Source
 - Decentralized
 ---

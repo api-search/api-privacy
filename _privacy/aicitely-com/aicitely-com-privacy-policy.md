@@ -85,7 +85,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- BrandCitation
+- Brand Citation
 - SEO
 - Analytics
 ---

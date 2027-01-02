@@ -78,7 +78,7 @@ synthetic: false
 tags:
 - Company
 - Fashion Tech
-- CoolingFabric
+- Cooling Fabric
 - Sustainable
-- CustomFabric
+- Custom Fabric
 ---

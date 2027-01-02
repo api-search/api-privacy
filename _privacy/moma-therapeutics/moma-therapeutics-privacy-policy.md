@@ -73,5 +73,5 @@ tags:
 - Life Sciences
 - Structural Biology
 - Machine Learning
-- content-api
+- Content API
 ---

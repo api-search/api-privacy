@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: aside-download-api-openapi.yml
+  format: yaml
+  label: Aside Download API
+  slug: aside-download-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aside/openapi/aside-download-api-openapi.yml
 claim_count: 14
 description: ''
 doc:

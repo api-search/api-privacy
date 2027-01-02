@@ -114,12 +114,6 @@ api_specs:
   slug: alto-vebra-partners-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-partners-api-openapi.yml
-- filename: alto-vebra-products-api-openapi.yml
-  format: yaml
-  label: Alto (Vebra / Zoopla) Products API
-  slug: alto-vebra-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-products-api-openapi.yml
 - filename: alto-vebra-referencechecks-api-openapi.yml
   format: yaml
   label: Alto (Vebra / Zoopla) Reference Checks API
@@ -164,13 +158,19 @@ api_specs:
   url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-tenancies-api-openapi.yml
 - filename: alto-vebra-file-notes-api-openapi.yml
   format: yaml
-  label: Alto (Vebra / Zoopla) File Notes API
+  label: Alto File Notes API
   slug: alto-vebra-file-notes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-file-notes-api-openapi.yml
+- filename: alto-vebra-products-api-openapi.yml
+  format: yaml
+  label: Alto Products API
+  slug: alto-vebra-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-products-api-openapi.yml
 - filename: alto-vebra-work-orders-api-openapi.yml
   format: yaml
-  label: Alto (Vebra / Zoopla) Work Orders API
+  label: Alto Work Orders API
   slug: alto-vebra-work-orders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-work-orders-api-openapi.yml
@@ -239,7 +239,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Alto (Vebra / Zoopla)
 provenance_date: '2026-11-09'
-provider_name: Alto (Vebra / Zoopla)
+provider_name: Alto
 provider_slug: alto-vebra
 slug: alto-vebra-privacy-policy
 source_date: '2026-11-09'

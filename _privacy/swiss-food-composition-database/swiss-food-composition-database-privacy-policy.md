@@ -86,7 +86,7 @@ synthetic: false
 tags:
 - Food
 - Nutrition
-- food-composition
+- Food Composition
 - Health
 - Open Data
 - Government

@@ -595,7 +595,7 @@ summary_line: 25 quoted statements, read from Strivacity's own page on 2026-11-1
 synthetic: false
 tags:
 - Identity
-- customer-identity-and-access-management
+- Customer Identity and Access Management
 - CIAM
 - Authentication
 - Authorization

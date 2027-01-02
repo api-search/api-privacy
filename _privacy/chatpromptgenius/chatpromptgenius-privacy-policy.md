@@ -77,7 +77,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- PromptMarketplace
+- Prompt Marketplace
 - Marketing
 - E-Commerce
 ---

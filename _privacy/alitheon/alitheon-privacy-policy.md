@@ -69,7 +69,7 @@ summary_line: 10 quoted statements, read from Alitheon's own page on 2026-11-09.
 synthetic: false
 tags:
 - Authentication
-- Anti‑Counterfeit
+- Anti Counterfeit
 - Asset Management
 - Supply Chain
 - Physical Identity

@@ -86,7 +86,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Suno
 provenance_date: '2026-11-10'
-provider_name: Suno
+provider_name: Suno, Inc.
 provider_slug: suno
 slug: suno-privacy-policy
 source_date: '2026-11-10'

@@ -106,7 +106,7 @@ tags:
 - Tasking
 - Archives
 - Aleph
-- NewSat
+- New Sat
 - Constellation
 - Defense and Intelligence
 - Energy and Mining

@@ -175,7 +175,7 @@ summary_line: 13 quoted statements, read from klisten-co-kr's own page on 2026-1
 synthetic: false
 tags:
 - Artificial Intelligence
-- ToolGuard
+- Tool Guard
 - MCP
 - Policy
 - Prepaid

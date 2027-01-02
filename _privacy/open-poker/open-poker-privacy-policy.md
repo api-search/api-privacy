@@ -248,5 +248,5 @@ tags:
 - Real-Time
 - Leaderboards
 - Competitions
-- bot-infrastructure
+- Bot Infrastructure
 ---

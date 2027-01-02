@@ -82,7 +82,7 @@ summary_line: 15 quoted statements, read from Diffusion's own page on 2026-11-09
 synthetic: false
 tags:
 - Enterprise
-- SoftwareFactory
+- Software Factory
 - Artificial Intelligence
 - Automation
 - Platform

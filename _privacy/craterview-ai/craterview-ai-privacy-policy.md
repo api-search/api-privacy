@@ -106,7 +106,7 @@ synthetic: false
 tags:
 - Image Processing
 - Artificial Intelligence
-- PhotoRestoration
+- Photo Restoration
 - Upscaling
 - Multimedia
 ---

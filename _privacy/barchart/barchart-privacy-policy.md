@@ -60,6 +60,12 @@ api_specs:
   slug: barchart-cryptocurrency-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/barchart/openapi/barchart-cryptocurrency-data-api-openapi.yml
+- filename: barchart-cmdtymatch-api-openapi.yml
+  format: yaml
+  label: Barchart cmdtyMatch API
+  slug: barchart-cmdtymatch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/barchart/openapi/barchart-cmdtymatch-api-openapi.yml
 claim_count: 15
 description: ''
 doc:

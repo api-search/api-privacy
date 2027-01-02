@@ -89,8 +89,8 @@ summary_line: 18 quoted statements, read from Kujiale's own page on 2026-11-09.
 synthetic: false
 tags:
 - 3D Design
-- CloudDesign
+- Cloud Design
 - Artificial Intelligence
 - Interior Design
-- HomeDecoration
+- Home Decoration
 ---

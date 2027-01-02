@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: joinbunch-com-files-api-openapi.yml
+- filename: bunch-files-api-openapi.yml
   format: yaml
   label: Bunch Files API
-  slug: joinbunch-com-files-api
+  slug: bunch-files-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/bunch/openapi/joinbunch-com-files-api-openapi.yml
+  url: https://artifacts.apis.io/bunch/openapi/bunch-files-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

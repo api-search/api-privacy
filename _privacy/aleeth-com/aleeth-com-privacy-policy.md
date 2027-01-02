@@ -66,5 +66,5 @@ tags:
 - Governance
 - Control Plane
 - Autonomous AI
-- InstitutionalControl
+- Institutional Control
 ---

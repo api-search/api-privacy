@@ -102,7 +102,7 @@ summary_line: 25 quoted statements, read from AVATOUR's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- VideoCollaboration
+- Video Collaboration
 - Remote Inspection
 - Virtual Tours
 - Artificial Intelligence

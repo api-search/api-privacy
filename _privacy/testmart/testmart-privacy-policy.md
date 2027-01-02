@@ -73,6 +73,6 @@ tags:
 - Company
 - Government
 - Procurement
-- TestEquipment
+- Test Equipment
 - Marketplace
 ---

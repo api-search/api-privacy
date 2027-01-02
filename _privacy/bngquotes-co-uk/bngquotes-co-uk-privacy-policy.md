@@ -99,7 +99,7 @@ synthetic: false
 tags:
 - Company
 - Biodiversity
-- NetGain
+- Net Gain
 - United Kingdom
 - Ecology
 ---

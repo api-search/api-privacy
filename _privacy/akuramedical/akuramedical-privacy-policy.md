@@ -90,7 +90,7 @@ synthetic: false
 tags:
 - Company
 - Medical Devices
-- VascularHealth
+- Vascular Health
 - Thrombectomy
 - Innovation
 ---

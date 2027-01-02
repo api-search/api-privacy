@@ -70,6 +70,6 @@ tags:
 - Company
 - Agriculture
 - Genomics
-- SeedTechnology
+- Seed Technology
 - Food Security
 ---

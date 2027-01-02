@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: apollo-graphql-openapi-generated.yml
+  format: yaml
+  label: Apollo GraphQL API
+  slug: apollo-graphql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apollo-graphql/openapi/_ae-authored/apollo-graphql-openapi-generated.yml
 claim_count: 24
 description: ''
 doc:

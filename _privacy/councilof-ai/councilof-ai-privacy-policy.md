@@ -847,7 +847,7 @@ summary_line: 21 quoted statements, read from Council of AI's own page on 2026-1
 synthetic: false
 tags:
 - AI Governance
-- AI Measurement
+- AI measurement
 - AI Safety
 - EU AI Act
 - Compliance

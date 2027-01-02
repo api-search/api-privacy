@@ -6,12 +6,6 @@ api_specs:
   slug: atomtickets-partner-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/atomtickets/openapi/atomtickets-partner-api-openapi.yml
-- filename: atomtickets-partner-api-openapi.yml
-  format: yaml
-  label: Atomtickets Partner API
-  slug: atomtickets-partner-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/atomtickets/openapi/atomtickets-partner-api-openapi.yml
 - filename: atomtickets-ping-api-openapi.yml
   format: yaml
   label: Atomtickets Ping API

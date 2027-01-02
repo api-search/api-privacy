@@ -390,12 +390,6 @@ api_specs:
   slug: clerk-com-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-well-known-api-openapi.yml
-- filename: clerk-webhooks-asyncapi.yml
-  format: yaml
-  label: Clerk Webhooks (Svix)
-  slug: webhooks
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/clerk/asyncapi/clerk-webhooks-asyncapi.yml
 - filename: clerk-com-admin-portal-link-tokens-api-openapi.yml
   format: yaml
   label: Clerk Admin Portal Link Tokens API
@@ -420,6 +414,12 @@ api_specs:
   slug: clerk-com-sso-bypass-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-sso-bypass-api-openapi.yml
+- filename: clerk-com-logs-api-openapi.yml
+  format: yaml
+  label: Clerk Logs API
+  slug: clerk-com-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-logs-api-openapi.yml
 - filename: clerk-com-api-keys-api-openapi.yml
   format: yaml
   label: Clerk API Keys API
@@ -480,6 +480,12 @@ api_specs:
   slug: clerk-com-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-users-api-openapi.yml
+- filename: clerk-webhooks-asyncapi.yml
+  format: yaml
+  label: Clerk Webhooks (Svix)
+  slug: webhooks
+  spec_type: AsyncAPI
+  url: https://raw.githubusercontent.com/api-evangelist/clerk/refs/heads/main/asyncapi/clerk-webhooks-asyncapi.yml
 claim_count: 21
 description: ''
 doc:

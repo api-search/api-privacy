@@ -96,5 +96,5 @@ tags:
 - Life Sciences
 - Compliance
 - Artificial Intelligence
-- eClinical
+- E Clinical
 ---

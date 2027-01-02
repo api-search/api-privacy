@@ -107,7 +107,7 @@ synthetic: false
 tags:
 - Company
 - Workplace Analytics
-- RealEstateTech
+- Real Estate Tech
 - IoT
 - Data Analytics
 ---

@@ -87,5 +87,5 @@ tags:
 - Health Information
 - Behavioral Health
 - MCP
-- content-api
+- Content API
 ---

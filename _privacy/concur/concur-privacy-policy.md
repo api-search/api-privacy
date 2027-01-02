@@ -1,23 +1,5 @@
 ---
 api_specs:
-- filename: concur-expense-reports-api-openapi.yml
-  format: yaml
-  label: SAP Concur Expense Reports API
-  slug: concur-expense-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/concur/openapi/concur-expense-reports-api-openapi.yml
-- filename: concur-expenses-api-openapi.yml
-  format: yaml
-  label: SAP Concur Expenses API
-  slug: concur-expenses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/concur/openapi/concur-expenses-api-openapi.yml
-- filename: concur-allocations-api-openapi.yml
-  format: yaml
-  label: SAP Concur Allocations API
-  slug: concur-allocations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/concur/openapi/concur-allocations-api-openapi.yml
 - filename: concur-comments-api-openapi.yml
   format: yaml
   label: SAP Concur Comments API
@@ -66,6 +48,24 @@ api_specs:
   slug: concur-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/concur/openapi/concur-workflows-api-openapi.yml
+- filename: concur-allocations-api-openapi.yml
+  format: yaml
+  label: SAP Concur Allocations API
+  slug: concur-allocations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/concur/openapi/concur-allocations-api-openapi.yml
+- filename: concur-expense-reports-api-openapi.yml
+  format: yaml
+  label: SAP Concur Expense Reports API
+  slug: concur-expense-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/concur/openapi/concur-expense-reports-api-openapi.yml
+- filename: concur-expenses-api-openapi.yml
+  format: yaml
+  label: SAP Concur Expenses API
+  slug: concur-expenses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/concur/openapi/concur-expenses-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

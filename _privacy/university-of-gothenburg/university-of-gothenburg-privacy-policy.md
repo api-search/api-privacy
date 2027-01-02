@@ -36,12 +36,6 @@ api_specs:
   slug: university-of-gothenburg-count-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-count-api-openapi.yml
-- filename: university-of-gothenburg-documentation-api-openapi.yml
-  format: yaml
-  label: University of Gothenburg Documentation API
-  slug: university-of-gothenburg-documentation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-documentation-api-openapi.yml
 - filename: university-of-gothenburg-editing-api-openapi.yml
   format: yaml
   label: University of Gothenburg Editing API
@@ -102,12 +96,6 @@ api_specs:
   slug: university-of-gothenburg-metadata-retrieval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-metadata-retrieval-api-openapi.yml
-- filename: university-of-gothenburg-misc-api-openapi.yml
-  format: yaml
-  label: University of Gothenburg Misc API
-  slug: university-of-gothenburg-misc-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-misc-api-openapi.yml
 - filename: university-of-gothenburg-oai-pmh-api-openapi.yml
   format: yaml
   label: University of Gothenburg OAI PMH API
@@ -138,12 +126,6 @@ api_specs:
   slug: university-of-gothenburg-searching-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-searching-api-openapi.yml
-- filename: university-of-gothenburg-statistics-api-openapi.yml
-  format: yaml
-  label: University of Gothenburg Statistics API
-  slug: university-of-gothenburg-statistics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-statistics-api-openapi.yml
 - filename: university-of-gothenburg-user-management-api-openapi.yml
   format: yaml
   label: University of Gothenburg User Management API
@@ -156,6 +138,42 @@ api_specs:
   slug: university-of-gothenburg-word-picture-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-word-picture-api-openapi.yml
+- filename: university-of-gothenburg-entries-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Entries API
+  slug: university-of-gothenburg-entries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-entries-api-openapi.yml
+- filename: university-of-gothenburg-inflectionrules-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Inflectionrules API
+  slug: university-of-gothenburg-inflectionrules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-inflectionrules-api-openapi.yml
+- filename: university-of-gothenburg-querying-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Querying API
+  slug: university-of-gothenburg-querying-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-querying-api-openapi.yml
+- filename: university-of-gothenburg-documentation-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Documentation API
+  slug: university-of-gothenburg-documentation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-documentation-api-openapi.yml
+- filename: university-of-gothenburg-misc-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Misc API
+  slug: university-of-gothenburg-misc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-misc-api-openapi.yml
+- filename: university-of-gothenburg-statistics-api-openapi.yml
+  format: yaml
+  label: University of Gothenburg Statistics API
+  slug: university-of-gothenburg-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-gothenburg/openapi/university-of-gothenburg-statistics-api-openapi.yml
 claim_count: 16
 description: ''
 doc:

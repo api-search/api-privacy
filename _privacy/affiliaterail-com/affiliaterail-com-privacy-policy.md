@@ -265,6 +265,6 @@ tags:
 - Software-as-a-Service
 - Marketing
 - Payments
-- AffiliateSoftware
+- Affiliate Software
 - Company
 ---

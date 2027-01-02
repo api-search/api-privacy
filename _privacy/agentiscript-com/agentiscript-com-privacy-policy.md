@@ -48,7 +48,7 @@ synthetic: false
 tags:
 - Open Source
 - Visual Language
-- AgenticEconomy
+- Agentic Economy
 - Tokenization
 - Artificial Intelligence
 ---

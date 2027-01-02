@@ -1000,13 +1000,13 @@ synthetic: false
 tags:
 - Pensions
 - Retirement
-- workplace-pension
-- auto-enrolment
+- Workplace Pension
+- Auto-Enrolment
 - Payroll
 - Fintech
 - Financial Services
 - United Kingdom
-- master-trust
+- Master Trust
 - Employee Benefits
 - Contributions
 - papdis

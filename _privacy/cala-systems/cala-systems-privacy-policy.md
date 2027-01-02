@@ -89,8 +89,8 @@ summary_line: 17 quoted statements, read from Cala Systems's own page on 2026-11
 synthetic: false
 tags:
 - Company
-- HeatPump
-- WaterHeater
+- Heat Pump
+- Water Heater
 - Energy Efficiency
 - USA
 ---

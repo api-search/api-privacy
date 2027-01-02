@@ -114,7 +114,7 @@ tags:
 - Electronic Health Records
 - openEHR
 - FHIR
-- MedMij
+- Med Mij
 - Interoperability
 - Mental Health
 - Netherlands

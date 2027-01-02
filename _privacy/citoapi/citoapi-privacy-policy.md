@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: citoapi-golf-api-openapi.yml
+  format: yaml
+  label: Cito Golf API
+  slug: citoapi-golf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-golf-api-openapi.yml
 - filename: citoapi-bkfc-api-openapi.yml
   format: yaml
   label: Cito CS2 API BKFC API
@@ -60,6 +66,162 @@ api_specs:
   slug: citoapi-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/citoapi/openapi/citoapi-utility-api-openapi.yml
+- filename: citoapi-affliction-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Affliction API
+  slug: citoapi-affliction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-affliction-api-openapi.yml
+- filename: citoapi-bellator-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Bellator API
+  slug: citoapi-bellator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-bellator-api-openapi.yml
+- filename: citoapi-brave-cf-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API BRAVE CF API
+  slug: citoapi-brave-cf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-brave-cf-api-openapi.yml
+- filename: citoapi-cage-warriors-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Cage Warriors API
+  slug: citoapi-cage-warriors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-cage-warriors-api-openapi.yml
+- filename: citoapi-coverage-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Coverage API
+  slug: citoapi-coverage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-coverage-api-openapi.yml
+- filename: citoapi-dota2-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Dota2 API
+  slug: citoapi-dota2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-dota2-api-openapi.yml
+- filename: citoapi-dream-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API DREAM API
+  slug: citoapi-dream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-dream-api-openapi.yml
+- filename: citoapi-elitexc-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Elite XC API
+  slug: citoapi-elitexc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-elitexc-api-openapi.yml
+- filename: citoapi-fnc-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API FNC API
+  slug: citoapi-fnc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-fnc-api-openapi.yml
+- filename: citoapi-golf-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Golf API
+  slug: citoapi-golf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-golf-api-openapi.yml
+- filename: citoapi-ksw-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API KSW API
+  slug: citoapi-ksw-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-ksw-api-openapi.yml
+- filename: citoapi-league-of-legends-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API League of Legends API
+  slug: citoapi-league-of-legends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-league-of-legends-api-openapi.yml
+- filename: citoapi-lfa-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API LFA API
+  slug: citoapi-lfa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-lfa-api-openapi.yml
+- filename: citoapi-lol-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Lol API
+  slug: citoapi-lol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-lol-api-openapi.yml
+- filename: citoapi-mma-all-promotions-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API MMA (all promotions) API
+  slug: citoapi-mma-all-promotions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-mma-all-promotions-api-openapi.yml
+- filename: citoapi-odds-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Odds API
+  slug: citoapi-odds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-odds-api-openapi.yml
+- filename: citoapi-oktagon-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API OKTAGON API
+  slug: citoapi-oktagon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-oktagon-api-openapi.yml
+- filename: citoapi-one-championship-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API ONE Championship API
+  slug: citoapi-one-championship-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-one-championship-api-openapi.yml
+- filename: citoapi-pfl-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API PFL API
+  slug: citoapi-pfl-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-pfl-api-openapi.yml
+- filename: citoapi-pride-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API PRIDE API
+  slug: citoapi-pride-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-pride-api-openapi.yml
+- filename: citoapi-rizin-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API RIZIN API
+  slug: citoapi-rizin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-rizin-api-openapi.yml
+- filename: citoapi-strikeforce-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Strikeforce API
+  slug: citoapi-strikeforce-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-strikeforce-api-openapi.yml
+- filename: citoapi-valorant-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API Valorant API
+  slug: citoapi-valorant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-valorant-api-openapi.yml
+- filename: citoapi-wec-api-openapi.yml
+  format: yaml
+  label: Cito CS2 API WEC API
+  slug: citoapi-wec-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-wec-api-openapi.yml
+- filename: citoapi-golf-api-openapi.yml
+  format: yaml
+  label: Cito Golf API
+  slug: citoapi-golf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-golf-api-openapi.yml
+- filename: citoapi-golf-api-openapi.yml
+  format: yaml
+  label: Cito Golf API
+  slug: citoapi-golf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citoapi/openapi/citoapi-golf-api-openapi.yml
 claim_count: 16
 description: ''
 doc:
@@ -147,4 +309,9 @@ tags:
 - Esports
 - Gaming
 - Data
+- Sports Data
+- Live Scores
+- Player Stats
+- Odds
+- Developer Tools
 ---

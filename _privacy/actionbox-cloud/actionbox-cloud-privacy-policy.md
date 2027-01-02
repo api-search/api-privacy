@@ -193,7 +193,7 @@ summary_line: 19 quoted statements, read from actionbox-cloud's own page on 2026
 synthetic: false
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 - Approval
 - Cloud

@@ -76,7 +76,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Aduna
 provenance_date: '2026-11-09'
-provider_name: Aduna
+provider_name: Aduna Global
 provider_slug: aduna
 slug: aduna-privacy-policy
 source_date: '2026-11-09'

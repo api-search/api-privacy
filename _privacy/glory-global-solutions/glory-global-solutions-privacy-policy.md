@@ -72,7 +72,7 @@ summary_line: 11 quoted statements, read from Glory's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- CashAutomation
+- Cash Automation
 - Retail Tech
 - Financial Services
 - Gaming

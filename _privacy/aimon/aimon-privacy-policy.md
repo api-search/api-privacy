@@ -85,5 +85,5 @@ tags:
 - LLM Guardrails
 - RAG
 - AI Governance
-- Trustworthy AI
+- TrustworthyAI
 ---

@@ -426,6 +426,12 @@ api_specs:
   slug: arthurai-discovery-sources-v1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthurai/openapi/arthurai-discovery-sources-v1-api-openapi.yml
+- filename: arthurai-validation-api-openapi.yml
+  format: yaml
+  label: ArthurAI Validation API
+  slug: arthurai-validation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthurai/openapi/arthurai-validation-api-openapi.yml
 claim_count: 22
 description: ''
 doc:

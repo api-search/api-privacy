@@ -168,5 +168,5 @@ tags:
 - Legal Tech
 - Identity Verification
 - Audit Trail
-- data-residency-eu
+- Data Residency EU
 ---

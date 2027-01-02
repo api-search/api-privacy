@@ -75,6 +75,6 @@ tags:
 - Company
 - GIS
 - ESG
-- DataHosting
+- Data Hosting
 - Training
 ---

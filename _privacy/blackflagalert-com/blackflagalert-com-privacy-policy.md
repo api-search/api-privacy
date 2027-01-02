@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: blackflagalert-com-api-openapi.json
-  format: json
-  label: Black Flag Alert Open API v2 API
-  slug: black-flag-alert-open-api-v2-api
+- filename: blackflagalert-com-open-api-api-openapi.yml
+  format: yaml
+  label: Black Flag Alert Open API
+  slug: blackflagalert-com-open-api-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/blackflagalert-com/openapi/_original/blackflagalert-com-api-openapi.json
+  url: https://artifacts.apis.io/blackflagalert-com/openapi/blackflagalert-com-open-api-api-openapi.yml
 claim_count: 27
 description: ''
 doc:

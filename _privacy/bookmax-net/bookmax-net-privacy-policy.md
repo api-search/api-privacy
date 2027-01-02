@@ -102,7 +102,7 @@ summary_line: 23 quoted statements, read from Bookmax's own page on 2026-11-09.
 synthetic: false
 tags:
 - Bookmark
-- OnlineService
+- Online Service
 - Austria
 - Free
 - Premium

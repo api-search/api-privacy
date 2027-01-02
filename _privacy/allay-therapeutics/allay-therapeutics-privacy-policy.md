@@ -103,5 +103,5 @@ tags:
 - Clinical Stage
 - Health
 - Life Sciences
-- content-api
+- Content API
 ---

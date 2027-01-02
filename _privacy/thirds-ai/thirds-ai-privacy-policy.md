@@ -201,15 +201,15 @@ stated_fields:
 summary_line: 25 quoted statements, read from thirds.ai's own page on 2026-11-10.
 synthetic: false
 tags:
-- pdf-automation
-- image-automation
+- PDF Automation
+- Image Automation
 - Document Generation
 - HTML to PDF
 - HTML to Image
-- template-rendering
+- Template Rendering
 - Branded Content
 - Developer Tools
 - MCP Server
 - Agent-Native
-- marketing-ops
+- Marketing Ops
 ---

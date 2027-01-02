@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: a-security-openapi-generated.yml
+  format: yaml
+  label: A Security API
+  slug: a-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a-security/openapi/_ae-authored/a-security-openapi-generated.yml
 claim_count: 28
 description: ''
 doc:

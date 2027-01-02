@@ -133,7 +133,7 @@ stated_fields:
 summary_line: 23 quoted statements, read from Trustwell's own page on 2026-11-10.
 synthetic: false
 tags:
-- FoodIndustry
+- Food Industry
 - Food Safety
 - Nutrition
 - Supply Chain

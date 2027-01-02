@@ -303,5 +303,5 @@ tags:
 - SonarQube
 - CI/CD
 - Security
-- SonarCloud
+- Sonar Cloud
 ---

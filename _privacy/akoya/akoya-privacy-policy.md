@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: akoya-openapi-generated.yml
+  format: yaml
+  label: Akoya API
+  slug: akoya-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akoya/openapi/_ae-authored/akoya-openapi-generated.yml
 claim_count: 6
 description: ''
 doc:

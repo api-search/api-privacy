@@ -112,4 +112,8 @@ tags:
 - Search
 - Workspace
 - A2A
+- AI Workspace
+- Design Tools
+- Business Productivity
+- AI Models
 ---

@@ -97,7 +97,7 @@ stated_fields:
 summary_line: 19 quoted statements, read from Stay22's own page on 2026-11-10.
 synthetic: false
 tags:
-- TravelTech
+- Travel Tech
 - Affiliate Marketing
 - Software-as-a-Service
 - Event

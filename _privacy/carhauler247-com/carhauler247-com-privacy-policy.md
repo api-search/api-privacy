@@ -98,7 +98,7 @@ summary_line: 23 quoted statements, read from CarHauler247's own page on 2026-11
 synthetic: false
 tags:
 - Company
-- AutoTransport
+- Auto Transport
 - Shipping
 - Logistics
 - USA

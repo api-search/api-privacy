@@ -79,6 +79,6 @@ tags:
 - Company
 - Ergonomics
 - Workstations
-- BioPerformance
+- Bio Performance
 - E-Commerce
 ---

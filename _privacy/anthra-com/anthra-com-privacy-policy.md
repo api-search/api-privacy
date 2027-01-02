@@ -117,7 +117,7 @@ summary_line: 30 quoted statements, read from Anthra's own page on 2026-11-09.
 synthetic: false
 tags:
 - Artificial Intelligence
-- BookCreation
+- Book Creation
 - Writing
 - Illustration
 - Audiobook

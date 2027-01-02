@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: roofr-openapi-generated.yml
+  format: yaml
+  label: Roofr API
+  slug: roofr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/roofr/openapi/_ae-authored/roofr-openapi-generated.yml
 claim_count: 23
 description: ''
 doc:

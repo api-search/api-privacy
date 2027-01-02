@@ -115,7 +115,7 @@ tags:
 - Life Sciences
 - Pharmaceuticals
 - Maestro
-- LiveDesign
+- Live Design
 - PyMOL
 - Python API
 - KNIME

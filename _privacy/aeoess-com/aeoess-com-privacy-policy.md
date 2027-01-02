@@ -80,6 +80,6 @@ tags:
 - Artificial Intelligence
 - Governance
 - Open Source
-- AgentAuthority
+- Agent Authority
 - Platform
 ---

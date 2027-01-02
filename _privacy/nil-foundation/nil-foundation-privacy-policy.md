@@ -70,7 +70,7 @@ tags:
 - Layer 2
 - Ethereum
 - Zero-Knowledge Proofs
-- zkSharding
+- ZK Sharding
 - JSON-RPC
 - Smart Contracts
 - Developer Tools

@@ -127,7 +127,7 @@ tags:
 - Real Estate
 - Property Search
 - Portugal
-- Price-Tracking
+- Price Tracking
 - Mortgage
 - MCP
 - AI Agents

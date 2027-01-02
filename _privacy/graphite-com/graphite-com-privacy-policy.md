@@ -107,7 +107,7 @@ synthetic: false
 tags:
 - Code Review
 - Stacked PRs
-- merge-queue
+- Merge Queue
 - AI Code Review
 - Developer Tools
 - GitHub

@@ -93,7 +93,7 @@ tags:
 - Company
 - Artificial Intelligence
 - AI Agents
-- Personal Context
+- Personal-Context
 - Memory
 - MCP
 - Developer Tools

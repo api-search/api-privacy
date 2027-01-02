@@ -111,7 +111,7 @@ synthetic: false
 tags:
 - Company
 - Virtual Worlds
-- ImmersiveTech
+- Immersive Tech
 - Gaming
 - Platform
 ---

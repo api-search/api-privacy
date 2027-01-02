@@ -65,7 +65,7 @@ stated_fields:
 summary_line: 10 quoted statements, read from Carchex's own page on 2026-11-09.
 synthetic: false
 tags:
-- VehicleProtection
+- Vehicle Protection
 - Warranty
 - Automotive
 - US

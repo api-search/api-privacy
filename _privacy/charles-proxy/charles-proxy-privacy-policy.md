@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: charles-proxy-openapi-generated.yml
+  format: yaml
+  label: Charles Proxy API
+  slug: charles-proxy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/charles-proxy/openapi/_ae-authored/charles-proxy-openapi-generated.yml
 claim_count: 3
 description: ''
 doc:

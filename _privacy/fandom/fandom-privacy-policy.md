@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: fandom-openapi-generated.yml
+  format: yaml
+  label: Fandom API
+  slug: fandom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fandom/openapi/_ae-authored/fandom-openapi-generated.yml
 claim_count: 25
 description: ''
 doc:
@@ -107,7 +114,7 @@ tags:
 - Company
 - Consumer
 - Wiki
-- MediaWiki
+- Media Wiki
 - Media
 - Entertainment
 - Community

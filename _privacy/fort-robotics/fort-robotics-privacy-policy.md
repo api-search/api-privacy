@@ -97,4 +97,6 @@ tags:
 - Artificial Intelligence
 - Safety
 - Platform
+- Automation
+- Industry
 ---

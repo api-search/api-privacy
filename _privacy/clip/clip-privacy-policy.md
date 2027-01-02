@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: clip-openapi-generated.yml
+  format: yaml
+  label: Clip API
+  slug: clip-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/clip/openapi/_ae-authored/clip-openapi-generated.yml
 claim_count: 23
 description: ''
 doc:

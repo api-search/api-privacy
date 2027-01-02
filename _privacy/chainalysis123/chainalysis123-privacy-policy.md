@@ -86,7 +86,7 @@ summary_line: 17 quoted statements, read from Chainalysis123's own page on 2026-
 synthetic: false
 tags:
 - Blockchain Analytics
-- crypto compliance
+- Crypto Compliance
 - Investigations
 - Financial Institutions
 - Law Enforcement

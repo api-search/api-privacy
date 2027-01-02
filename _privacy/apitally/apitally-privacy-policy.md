@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: apitally-openapi.yml
+  format: yaml
+  label: Apitally API
+  slug: apitally-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apitally/openapi/apitally-openapi.yml
 claim_count: 22
 description: ''
 doc:

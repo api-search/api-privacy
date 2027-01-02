@@ -70,7 +70,7 @@ synthetic: false
 tags:
 - Company
 - Japan
-- UrbanRural
+- Urban Rural
 - Community
 - Services
 ---

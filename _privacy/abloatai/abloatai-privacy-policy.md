@@ -161,12 +161,12 @@ synthetic: false
 tags:
 - Agent Infrastructure
 - Multi‑Agent Coordination
-- concurrency-control
+- Concurrency Control
 - State Management
 - Database
 - PostgreSQL
 - Real-time Sync
 - MCP
 - Developer Tools
-- backend-infrastructure
+- Backend Infrastructure
 ---

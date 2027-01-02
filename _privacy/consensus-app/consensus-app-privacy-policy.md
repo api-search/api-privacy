@@ -87,5 +87,5 @@ summary_line: 14 quoted statements, read from Consensus's own page on 2026-11-09
 synthetic: false
 tags:
 - Artificial Intelligence
-- EducationalApplication
+- Educational Application
 ---

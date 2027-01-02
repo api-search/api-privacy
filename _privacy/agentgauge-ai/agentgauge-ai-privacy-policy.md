@@ -88,7 +88,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Agent Readiness
-- WebScanning
+- Web Scanning
 - SEO
-- Llms.txt
+- llms.txt
 ---
